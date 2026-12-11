@@ -1,0 +1,10 @@
+langchain
+langchain-community
+qdrant-client
+sentence-transformers
+pymupdf
+beautifulsoup4
+requests
+tqdm
+numpy
+jsonschema>=4.18,<5

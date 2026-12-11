@@ -1,0 +1,536 @@
+[
+  {
+    "id": "sign_001",
+    "query": "Biển P.127 có ý nghĩa gì?",
+    "category": "traffic_sign",
+    "difficulty": "easy",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "qcvn41_2024",
+        "appendix": "B",
+        "appendix_item": "B.27",
+        "sign_code": "P.127",
+        "source_pages": [89],
+        "anchor": "B.27 Biển số P.127 \"Tốc độ tối đa cho phép\""
+      }
+    ],
+    "reference_answer": "Biển P.127 là biển \"Tốc độ tối đa cho phép\", dùng để báo tốc độ tối đa cho phép đối với xe cơ giới."
+  },
+  {
+    "id": "sign_002",
+    "query": "Biển P.125 là biển gì?",
+    "category": "traffic_sign",
+    "difficulty": "easy",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "qcvn41_2024",
+        "appendix": "B",
+        "appendix_item": "B.25",
+        "sign_code": "P.125",
+        "source_pages": [88],
+        "anchor": "B.25 Biển số P.125 \"Cấm vượt\""
+      }
+    ],
+    "reference_answer": "Biển P.125 là biển \"Cấm vượt\", báo cấm các loại xe cơ giới vượt nhau theo phạm vi hiệu lực của biển."
+  },
+  {
+    "id": "sign_003",
+    "query": "Biển P.130 có ý nghĩa gì?",
+    "category": "traffic_sign",
+    "difficulty": "easy",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "qcvn41_2024",
+        "appendix": "B",
+        "appendix_item": "B.30",
+        "sign_code": "P.130",
+        "source_pages": [93],
+        "anchor": "B.30 Biển số P.130 \"Cấm dừng xe và đỗ xe\""
+      }
+    ],
+    "reference_answer": "Biển P.130 là biển \"Cấm dừng xe và đỗ xe\"."
+  },
+  {
+    "id": "sign_004",
+    "query": "Biển DP.134 báo hiệu điều gì?",
+    "category": "traffic_sign",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "qcvn41_2024",
+        "appendix": "B",
+        "appendix_item": "B.34",
+        "sign_code": "DP.134",
+        "source_pages": [95],
+        "anchor": "B.34 Biển số DP.134 \"Hết tốc độ tối đa cho phép\""
+      }
+    ],
+    "reference_answer": "Biển DP.134 báo hết đoạn đường áp dụng tốc độ tối đa cho phép và làm hết hiệu lực của biển P.127."
+  },
+  {
+    "id": "sign_005",
+    "query": "Biển R.122 yêu cầu người điều khiển phương tiện làm gì?",
+    "category": "traffic_sign",
+    "difficulty": "easy",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "qcvn41_2024",
+        "appendix": "D",
+        "appendix_item": "D.1",
+        "sign_code": "R.122",
+        "source_pages": [115],
+        "anchor": "D.1 Biển số R.122 \"Dừng lại\""
+      }
+    ],
+    "reference_answer": "Biển R.122 là biển \"Dừng lại\", buộc các xe phải dừng lại theo quy định."
+  },
+  {
+    "id": "sign_006",
+    "query": "Biển R.306 quy định gì về tốc độ?",
+    "category": "traffic_sign",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "qcvn41_2024",
+        "appendix": "D",
+        "appendix_item": "D.6",
+        "sign_code": "R.306",
+        "source_pages": [118],
+        "anchor": "D.6 Biển số R.306 \"Tốc độ tối thiểu cho phép\""
+      }
+    ],
+    "reference_answer": "Biển R.306 quy định tốc độ tối thiểu cho phép; xe cơ giới phải chạy không nhỏ hơn trị số ghi trên biển trong điều kiện giao thông thuận lợi và an toàn."
+  },
+  {
+    "id": "sign_007",
+    "query": "Biển W.201 dùng để cảnh báo gì?",
+    "category": "traffic_sign",
+    "difficulty": "easy",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "qcvn41_2024",
+        "appendix": "C",
+        "appendix_item": "C.1",
+        "sign_code": "W.201",
+        "source_pages": [98],
+        "anchor": "C.1 Biển số W.201 (a,b) \"Chỗ ngoặt nguy hiểm\""
+      }
+    ],
+    "reference_answer": "Biển W.201(a,b) dùng để báo trước chỗ ngoặt nguy hiểm."
+  },
+  {
+    "id": "sign_008",
+    "query": "Biển phụ S.501 dùng để làm gì?",
+    "category": "traffic_sign",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "qcvn41_2024",
+        "appendix": "F",
+        "appendix_item": "F.1",
+        "sign_code": "S.501",
+        "source_pages": [151],
+        "anchor": "F.1 Biển số S.501. \"Phạm vi tác dụng của biển\""
+      }
+    ],
+    "reference_answer": "Biển S.501 dùng để thông báo chiều dài phạm vi tác dụng của đoạn nguy hiểm, cấm, hiệu lệnh hoặc hạn chế của biển chính."
+  },
+  {
+    "id": "rule_001",
+    "query": "Khi có đồng thời hiệu lệnh người điều khiển giao thông, đèn, biển báo và vạch kẻ đường thì phải ưu tiên chấp hành theo thứ tự nào?",
+    "category": "traffic_rule",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "luat_ttatgt_vbhn55_2026",
+        "article": "11",
+        "clause": "2",
+        "source_pages": [10],
+        "anchor": "Người tham gia giao thông đường bộ phải chấp hành báo hiệu đường bộ"
+      }
+    ],
+    "reference_answer": "Thứ tự ưu tiên: hiệu lệnh của người điều khiển giao thông; tín hiệu đèn giao thông; biển báo hiệu đường bộ; vạch kẻ đường và dấu hiệu khác trên mặt đường; cọc tiêu, tường bảo vệ, rào chắn, đinh/tiêu phản quang, cột Km, cọc H; thiết bị âm thanh báo hiệu đường bộ."
+  },
+  {
+    "id": "rule_002",
+    "query": "Gặp đèn vàng thì người điều khiển phương tiện phải làm gì?",
+    "category": "traffic_rule",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "luat_ttatgt_vbhn55_2026",
+        "article": "11",
+        "clause": "4",
+        "point": "b",
+        "source_pages": [11],
+        "anchor": "Tín hiệu đèn màu vàng phải dừng lại trước vạch dừng"
+      }
+    ],
+    "reference_answer": "Phải dừng trước vạch dừng; nếu đang trên hoặc đã qua vạch dừng khi đèn chuyển vàng thì được đi tiếp. Đèn vàng nhấp nháy thì được đi nhưng phải quan sát, giảm tốc độ hoặc dừng lại để nhường đường khi cần."
+  },
+  {
+    "id": "rule_003",
+    "query": "Nếu biển báo tạm thời và biển báo cố định có ý nghĩa khác nhau thì phải chấp hành biển nào?",
+    "category": "traffic_rule",
+    "difficulty": "easy",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "luat_ttatgt_vbhn55_2026",
+        "article": "11",
+        "clause": "12",
+        "source_pages": [12],
+        "anchor": "phải chấp hành hiệu lệnh của biển báo hiệu tạm thời"
+      }
+    ],
+    "reference_answer": "Phải chấp hành hiệu lệnh của biển báo hiệu tạm thời."
+  },
+  {
+    "id": "rule_004",
+    "query": "Khi chuyển làn, mỗi lần được phép chuyển bao nhiêu làn?",
+    "category": "traffic_rule",
+    "difficulty": "easy",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "luat_ttatgt_vbhn55_2026",
+        "article": "13",
+        "clause": "2",
+        "source_pages": [13],
+        "anchor": "mỗi lần chuyển làn đường chỉ được phép chuyển sang một làn đường liền kề"
+      }
+    ],
+    "reference_answer": "Mỗi lần chuyển làn chỉ được chuyển sang một làn đường liền kề và phải báo tín hiệu, quan sát, bảo đảm khoảng cách an toàn."
+  },
+  {
+    "id": "rule_005",
+    "query": "Có được vượt xe trong hầm đường bộ không?",
+    "category": "traffic_rule",
+    "difficulty": "easy",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "luat_ttatgt_vbhn55_2026",
+        "article": "14",
+        "clause": "6",
+        "point": "k",
+        "source_pages": [14],
+        "anchor": "k) Trong hầm đường bộ."
+      }
+    ],
+    "reference_answer": "Không. Trong hầm đường bộ thuộc trường hợp không được vượt xe."
+  },
+  {
+    "id": "rule_006",
+    "query": "Những nơi nào không được quay đầu xe?",
+    "category": "traffic_rule",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "luat_ttatgt_vbhn55_2026",
+        "article": "15",
+        "clause": "4",
+        "source_pages": [15],
+        "anchor": "Không được quay đầu xe ở phần đường dành cho người đi bộ qua đường"
+      }
+    ],
+    "reference_answer": "Không được quay đầu tại phần đường dành cho người đi bộ qua đường, trên cầu, đầu cầu, gầm cầu vượt, ngầm, nơi giao nhau cùng mức với đường sắt, đường hẹp, đường dốc, đoạn cong bị che khuất tầm nhìn, đường cao tốc, hầm đường bộ, đường một chiều, trừ trường hợp luật cho phép theo hiệu lệnh hoặc chỉ dẫn tạm thời."
+  },
+  {
+    "id": "rule_007",
+    "query": "Có được dừng hoặc đỗ xe trong phạm vi 5 mét tính từ mép đường giao nhau không?",
+    "category": "traffic_rule",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "luat_ttatgt_vbhn55_2026",
+        "article": "18",
+        "clause": "4",
+        "point": "h",
+        "source_pages": [16],
+        "anchor": "Nơi đường giao nhau và trong phạm vi 05 mét tính từ mép đường giao nhau"
+      }
+    ],
+    "reference_answer": "Không. Đây là vị trí không được dừng xe, đỗ xe."
+  },
+  {
+    "id": "penalty_001",
+    "query": "Ô tô chạy quá tốc độ từ 5 km/h đến dưới 10 km/h bị phạt bao nhiêu?",
+    "category": "penalty",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd168_2024",
+        "article": "6",
+        "clause": "3",
+        "point": "a",
+        "source_pages": [10],
+        "anchor": "Điều khiển xe chạy quá tốc độ quy định từ 05 km/h đến dưới 10 km/h"
+      }
+    ],
+    "reference_answer": "Phạt tiền từ 800.000 đồng đến 1.000.000 đồng."
+  },
+  {
+    "id": "penalty_002",
+    "query": "Ô tô chạy vượt tốc độ cho phép 15 km/h bị phạt bao nhiêu?",
+    "category": "penalty",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd168_2024",
+        "article": "6",
+        "clause": "5",
+        "point": "đ",
+        "source_pages": [13, 14],
+        "anchor": "Điều khiển xe chạy quá tốc độ quy định từ 10 km/h đến 20 km/h"
+      }
+    ],
+    "reference_answer": "Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng."
+  },
+  {
+    "id": "penalty_003",
+    "query": "Ô tô chạy quá tốc độ trên 20 km/h đến 35 km/h bị phạt bao nhiêu?",
+    "category": "penalty",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd168_2024",
+        "article": "6",
+        "clause": "6",
+        "point": "a",
+        "source_pages": [15],
+        "anchor": "Điều khiển xe chạy quá tốc độ quy định trên 20 km/h đến 35 km/h"
+      }
+    ],
+    "reference_answer": "Phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng."
+  },
+  {
+    "id": "penalty_004",
+    "query": "Ô tô vượt đèn đỏ bị phạt bao nhiêu?",
+    "category": "penalty",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd168_2024",
+        "article": "6",
+        "clause": "9",
+        "point": "b",
+        "source_pages": [16],
+        "anchor": "Không chấp hành hiệu lệnh của đèn tín hiệu giao thông"
+      }
+    ],
+    "reference_answer": "Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng."
+  },
+  {
+    "id": "penalty_005",
+    "query": "Đang lái ô tô mà dùng tay cầm điện thoại thì bị phạt bao nhiêu?",
+    "category": "penalty",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd168_2024",
+        "article": "6",
+        "clause": "5",
+        "point": "h",
+        "source_pages": [13, 14],
+        "anchor": "Dùng tay cầm và sử dụng điện thoại hoặc các thiết bị điện tử khác"
+      }
+    ],
+    "reference_answer": "Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng."
+  },
+  {
+    "id": "penalty_006",
+    "query": "Lái ô tô có nồng độ cồn chưa vượt quá 50 mg/100 ml máu hoặc 0,25 mg/l khí thở bị phạt bao nhiêu?",
+    "category": "penalty",
+    "difficulty": "hard",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd168_2024",
+        "article": "6",
+        "clause": "6",
+        "point": "c",
+        "source_pages": [15],
+        "anchor": "chưa vượt quá 50 miligam/100 mililít máu hoặc chưa vượt quá 0,25 miligam/1 lít khí thở"
+      }
+    ],
+    "reference_answer": "Phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng."
+  },
+  {
+    "id": "penalty_007",
+    "query": "Lái ô tô có nồng độ cồn vượt quá 0,4 mg/l khí thở bị phạt bao nhiêu?",
+    "category": "penalty",
+    "difficulty": "hard",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd168_2024",
+        "article": "6",
+        "clause": "11",
+        "point": "a",
+        "source_pages": [17],
+        "anchor": "vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở"
+      }
+    ],
+    "reference_answer": "Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng."
+  },
+  {
+    "id": "penalty_008",
+    "query": "Xe máy chạy quá tốc độ từ 10 km/h đến 20 km/h bị phạt bao nhiêu?",
+    "category": "penalty",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd168_2024",
+        "article": "7",
+        "clause": "4",
+        "point": "a",
+        "source_pages": [21],
+        "anchor": "Điều khiển xe chạy quá tốc độ quy định từ 10 km/h đến 20 km/h"
+      }
+    ],
+    "reference_answer": "Phạt tiền từ 800.000 đồng đến 1.000.000 đồng."
+  },
+  {
+    "id": "penalty_009",
+    "query": "Xe máy vượt đèn đỏ bị phạt bao nhiêu?",
+    "category": "penalty",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd168_2024",
+        "article": "7",
+        "clause": "7",
+        "point": "c",
+        "source_pages": [22],
+        "anchor": "Không chấp hành hiệu lệnh của đèn tín hiệu giao thông"
+      }
+    ],
+    "reference_answer": "Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng."
+  },
+  {
+    "id": "penalty_010",
+    "query": "Đang điều khiển xe máy mà dùng tay cầm điện thoại thì bị phạt bao nhiêu?",
+    "category": "penalty",
+    "difficulty": "medium",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd168_2024",
+        "article": "7",
+        "clause": "4",
+        "point": "đ",
+        "source_pages": [21],
+        "anchor": "dùng tay cầm và sử dụng điện thoại hoặc các thiết bị điện tử khác"
+      }
+    ],
+    "reference_answer": "Phạt tiền từ 800.000 đồng đến 1.000.000 đồng."
+  },
+  {
+    "id": "amendment_001",
+    "query": "Theo quy định sửa đổi năm 2026, chở trẻ dưới 10 tuổi và thấp dưới 1,35 m trên ô tô mà không dùng thiết bị an toàn phù hợp bị xử lý thế nào?",
+    "category": "amendment",
+    "difficulty": "hard",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd238_2026",
+        "article": "2",
+        "clause": "1",
+        "target_article": "6",
+        "target_clause": "1a",
+        "source_pages": [2],
+        "anchor": "Phạt cảnh cáo đối với người điều khiển xe ô tô thực hiện hành vi chở"
+      }
+    ],
+    "reference_answer": "Phạt cảnh cáo, trừ xe ô tô kinh doanh vận tải hành khách."
+  },
+  {
+    "id": "amendment_002",
+    "query": "Nghị định 238/2026/NĐ-CP có hiệu lực từ ngày nào?",
+    "category": "amendment",
+    "difficulty": "easy",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd238_2026",
+        "article": "20",
+        "clause": "1",
+        "source_pages": [13],
+        "anchor": "Nghị định này có hiệu lực thi hành từ ngày 15 tháng 8 năm 2026"
+      }
+    ],
+    "reference_answer": "Từ ngày 15 tháng 8 năm 2026."
+  },
+  {
+    "id": "amendment_003",
+    "query": "Quy định xử phạt liên quan đến thiết bị ghi nhận hình ảnh người lái xe đối với một số xe kinh doanh vận tải có hiệu lực từ khi nào?",
+    "category": "amendment",
+    "difficulty": "hard",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd238_2026",
+        "article": "18",
+        "target_article": "53",
+        "target_clause": "3",
+        "source_pages": [12],
+        "anchor": "có hiệu lực thi hành từ ngày 01 tháng 01 năm 2028"
+      }
+    ],
+    "reference_answer": "Từ ngày 01 tháng 01 năm 2028 đối với các trường hợp được liệt kê tại khoản 3 được bổ sung vào Điều 53."
+  },
+  {
+    "id": "amendment_004",
+    "query": "Quy định xử phạt liên quan đến thiết bị ghi nhận hình ảnh khoang chở khách có hiệu lực từ khi nào?",
+    "category": "amendment",
+    "difficulty": "hard",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd238_2026",
+        "article": "18",
+        "target_article": "53",
+        "target_clause": "4",
+        "source_pages": [12],
+        "anchor": "có hiệu lực thi hành từ ngày 01 tháng 01 năm 2029"
+      }
+    ],
+    "reference_answer": "Từ ngày 01 tháng 01 năm 2029."
+  },
+  {
+    "id": "amendment_005",
+    "query": "Một hành vi vi phạm xảy ra và kết thúc trước khi Nghị định 238/2026 có hiệu lực nhưng sau đó mới bị phát hiện thì áp dụng nghị định nào để xử phạt?",
+    "category": "amendment",
+    "difficulty": "hard",
+    "retrieval_type": "single",
+    "relevant": [
+      {
+        "document_id": "nd238_2026",
+        "article": "21",
+        "source_pages": [14],
+        "anchor": "áp dụng nghị định đang có hiệu lực tại thời điểm thực hiện hành vi vi phạm để xử phạt"
+      }
+    ],
+    "reference_answer": "Áp dụng nghị định đang có hiệu lực tại thời điểm thực hiện hành vi vi phạm."
+  }
+]

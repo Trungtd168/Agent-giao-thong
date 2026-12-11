@@ -1,0 +1,1431 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-10T06:51:00.278105+00:00",
+  "results": [
+    {
+      "artifact_id": "qcvn41_2024",
+      "status": "resolved",
+      "pages": [
+        {
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "sha256": "97414efbc5c0d0c12b73274c967b4240af09a1f3edf6f72322776cbcc95779ee",
+          "file": "source_pages/97414efbc5c0d0c12b73274c967b4240af09a1f3edf6f72322776cbcc95779ee.html",
+          "retrieved_at": "2026-12-10T06:50:56.590543+00:00"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "sha256": "b3f92c140c534254a7c9f86b0802cb1088d2810237381a914d4d28b3424bd767",
+          "file": "source_pages/b3f92c140c534254a7c9f86b0802cb1088d2810237381a914d4d28b3424bd767.html",
+          "retrieved_at": "2026-12-10T06:50:56.897794+00:00"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "sha256": "c6a569f2a37b21235da9eba681a86c635ba29d0887ea4a66361f1ccf17831343",
+          "file": "source_pages/c6a569f2a37b21235da9eba681a86c635ba29d0887ea4a66361f1ccf17831343.html",
+          "retrieved_at": "2026-12-10T06:50:57.022885+00:00"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "sha256": "6ed0d57cc313b51fb7f3bbf5525904c4d31a2fd4f6177bdb89f1f4d1dd74de3a",
+          "file": "source_pages/6ed0d57cc313b51fb7f3bbf5525904c4d31a2fd4f6177bdb89f1f4d1dd74de3a.html",
+          "retrieved_at": "2026-12-10T06:50:57.274931+00:00"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/51-bgtvt.pdf",
+          "label": "Tải về 51-bgtvt.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/51-bgtvt-kem.pdf",
+          "label": "Tải về 51-bgtvt-kem.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CР ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "label": "Quy định về số hóa hồ sơ, chia sẻ dữ liệu trong hoạt động thi hành tạm giữ, tạm giam, cấm đi khỏi nơi cư trú và thi hành án hình sự thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "label": "Quy định tiêu chí phân loại và tiêu chí, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập theo ngành, lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220546&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220529&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220530&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2025/TT-BTP ngày 10 tháng 6 năm 2025 của Bộ trưởng Bộ Tư pháp quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tư pháp",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220540&classid=1",
+          "label": "Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220526&classid=1",
+          "label": "Quy định quản lý, sử dụng thiết bị phát tín hiệu của xe quân sự được quyền ưu tiên thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220507&classid=1",
+          "label": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi của nhân viên bức xạ",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/437_2026_ndcp_08122026-signed.signed.pdf",
+          "label": "Tải về 437_2026_ndcp_08122026-signed.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "label": "Quy định về số hóa hồ sơ, chia sẻ dữ liệu trong hoạt động thi hành tạm giữ, tạm giam, cấm đi khỏi nơi cư trú và thi hành án hình sự thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "label": "Quy định tiêu chí phân loại và tiêu chí, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập theo ngành, lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220546&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220529&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220530&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2025/TT-BTP ngày 10 tháng 6 năm 2025 của Bộ trưởng Bộ Tư pháp quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tư pháp",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220540&classid=1",
+          "label": "Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220526&classid=1",
+          "label": "Quy định quản lý, sử dụng thiết bị phát tín hiệu của xe quân sự được quyền ưu tiên thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220507&classid=1",
+          "label": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi của nhân viên bức xạ",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220511&classid=1",
+          "label": "Ban hành Quy chế quản lý hoạt động thông tin đối ngoại trên địa bàn tỉnh Lai Châu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/221-bqp.signed.pdf",
+          "label": "Tải về 221-bqp.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CР ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "label": "Quy định tiêu chí phân loại và tiêu chí, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập theo ngành, lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220546&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220529&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220530&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2025/TT-BTP ngày 10 tháng 6 năm 2025 của Bộ trưởng Bộ Tư pháp quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tư pháp",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220540&classid=1",
+          "label": "Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220526&classid=1",
+          "label": "Quy định quản lý, sử dụng thiết bị phát tín hiệu của xe quân sự được quyền ưu tiên thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220507&classid=1",
+          "label": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi của nhân viên bức xạ",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220511&classid=1",
+          "label": "Ban hành Quy chế quản lý hoạt động thông tin đối ngoại trên địa bàn tỉnh Lai Châu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/29-bvhttdl.signed.pdf",
+          "label": "Tải về 29-bvhttdl.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CР ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555&classid=1",
+          "label": "Quy định về số hóa hồ sơ, chia sẻ dữ liệu trong hoạt động thi hành tạm giữ, tạm giam, cấm đi khỏi nơi cư trú và thi hành án hình sự thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220546&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220529&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220530&classid=1",
+          "label": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2025/TT-BTP ngày 10 tháng 6 năm 2025 của Bộ trưởng Bộ Tư pháp quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tư pháp",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220540&classid=1",
+          "label": "Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220526&classid=1",
+          "label": "Quy định quản lý, sử dụng thiết bị phát tín hiệu của xe quân sự được quyền ưu tiên thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220507&classid=1",
+          "label": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi của nhân viên bức xạ",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220511&classid=1",
+          "label": "Ban hành Quy chế quản lý hoạt động thông tin đối ngoại trên địa bàn tỉnh Lai Châu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553&classid=1",
+          "verification_status": "pending_review"
+        }
+      ],
+      "truncated": true,
+      "matched_urls": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/51-bgtvt-kem.pdf"
+      ]
+    },
+    {
+      "artifact_id": "luat_ttatgt_vbhn55_2026",
+      "status": "resolved",
+      "pages": [
+        {
+          "url": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "sha256": "4a9a37d20a89e88afb5ffe24b71e991b9ea0fbc2d410e43ed86b40cc21093e5e",
+          "file": "source_pages/4a9a37d20a89e88afb5ffe24b71e991b9ea0fbc2d410e43ed86b40cc21093e5e.html",
+          "retrieved_at": "2026-12-10T06:50:57.589274+00:00"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "sha256": "3753dd40a28eec80508d7d40b83ea56ca6a2e4d2d7fcbd1929aa7ec175780678",
+          "file": "source_pages/3753dd40a28eec80508d7d40b83ea56ca6a2e4d2d7fcbd1929aa7ec175780678.html",
+          "retrieved_at": "2026-12-10T06:50:57.917450+00:00"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "sha256": "ac025c36ebd94a089f5500af3a5feaadf3a28c9b9d70872331395cc835ecabfd",
+          "file": "source_pages/ac025c36ebd94a089f5500af3a5feaadf3a28c9b9d70872331395cc835ecabfd.html",
+          "retrieved_at": "2026-12-10T06:50:58.230093+00:00"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "sha256": "5e6434696207676a2406dd130c235ada4e04c5c864a7183972970f017bf3b46f",
+          "file": "source_pages/5e6434696207676a2406dd130c235ada4e04c5c864a7183972970f017bf3b46f.html",
+          "retrieved_at": "2026-12-10T06:50:58.785649+00:00"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "label": "Tải về 55-vbhn-vpqh.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "label": "Hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "label": "Quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "label": "Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220532&classid=0",
+          "label": "Chính sách đặc thù về giống, vốn và công nghệ trong phát triển nuôi trồng, khai thác dược liệu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220516&classid=0",
+          "label": "Hướng dẫn thực hiện Quyết định số 01/2012/QĐ-TTg ngày 09/01/2012 của Thủ tướng Chính phủ về một số chính sách hỗ trợ việc áp dụng Quy trình thực hành sản xuất nông nghiệp tốt trong nông nghiệp, lâm nghiệp và thủy sản",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220515&classid=0",
+          "label": "Quy định việc cung cấp thông tin, cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về trồng trọt",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220512&classid=0",
+          "label": "Quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220509&classid=0",
+          "label": "Về quản lý an toàn đập, hồ chứa nước",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220504&classid=0",
+          "label": "Ban hành Quy chế phối hợp liên ngành phòng, chống tệ nạn mại dâm",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220482&classid=0",
+          "label": "Hướng dẫn thực hiện chế độ, chính sách đối với Cựu chiến binh theo quy định tại Nghị định số 157/2016/NĐ-CP ngày 24 tháng 11 năm 2016 của Chính phủ sửa đổi, bổ sung Nghị định số 150/2006/NĐ-CP ngày 12 tháng 12 năm 2006 quy định chi tiết và hướng dẫn thi hành một số điều Pháp lệnh Cựu chiến binh",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/139-vbhn-bxd.signed.pdf",
+          "label": "Tải về 139-vbhn-bxd.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "label": "Quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "label": "Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220532&classid=0",
+          "label": "Chính sách đặc thù về giống, vốn và công nghệ trong phát triển nuôi trồng, khai thác dược liệu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220516&classid=0",
+          "label": "Hướng dẫn thực hiện Quyết định số 01/2012/QĐ-TTg ngày 09/01/2012 của Thủ tướng Chính phủ về một số chính sách hỗ trợ việc áp dụng Quy trình thực hành sản xuất nông nghiệp tốt trong nông nghiệp, lâm nghiệp và thủy sản",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220515&classid=0",
+          "label": "Quy định việc cung cấp thông tin, cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về trồng trọt",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220512&classid=0",
+          "label": "Quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220509&classid=0",
+          "label": "Về quản lý an toàn đập, hồ chứa nước",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220504&classid=0",
+          "label": "Ban hành Quy chế phối hợp liên ngành phòng, chống tệ nạn mại dâm",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220482&classid=0",
+          "label": "Hướng dẫn thực hiện chế độ, chính sách đối với Cựu chiến binh theo quy định tại Nghị định số 157/2016/NĐ-CP ngày 24 tháng 11 năm 2016 của Chính phủ sửa đổi, bổ sung Nghị định số 150/2006/NĐ-CP ngày 12 tháng 12 năm 2006 quy định chi tiết và hướng dẫn thi hành một số điều Pháp lệnh Cựu chiến binh",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220481&classid=0",
+          "label": "Hướng dẫn thực hiện Quyết định số 170/2008/QĐ-TTg ngày 18 tháng 12 năm 2008 của Thủ tướng Chính phủ về chế độ bảo hiểm y tế và trợ cấp mai táng đối với thanh niên xung phong thời kỳ kháng chiến chống Pháp",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/141-vbhn-bct.signed.pdf",
+          "label": "Tải về 141-vbhn-bct.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "label": "Hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "label": "Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220532&classid=0",
+          "label": "Chính sách đặc thù về giống, vốn và công nghệ trong phát triển nuôi trồng, khai thác dược liệu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220516&classid=0",
+          "label": "Hướng dẫn thực hiện Quyết định số 01/2012/QĐ-TTg ngày 09/01/2012 của Thủ tướng Chính phủ về một số chính sách hỗ trợ việc áp dụng Quy trình thực hành sản xuất nông nghiệp tốt trong nông nghiệp, lâm nghiệp và thủy sản",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220515&classid=0",
+          "label": "Quy định việc cung cấp thông tin, cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về trồng trọt",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220512&classid=0",
+          "label": "Quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220509&classid=0",
+          "label": "Về quản lý an toàn đập, hồ chứa nước",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220504&classid=0",
+          "label": "Ban hành Quy chế phối hợp liên ngành phòng, chống tệ nạn mại dâm",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220482&classid=0",
+          "label": "Hướng dẫn thực hiện chế độ, chính sách đối với Cựu chiến binh theo quy định tại Nghị định số 157/2016/NĐ-CP ngày 24 tháng 11 năm 2016 của Chính phủ sửa đổi, bổ sung Nghị định số 150/2006/NĐ-CP ngày 12 tháng 12 năm 2006 quy định chi tiết và hướng dẫn thi hành một số điều Pháp lệnh Cựu chiến binh",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220481&classid=0",
+          "label": "Hướng dẫn thực hiện Quyết định số 170/2008/QĐ-TTg ngày 18 tháng 12 năm 2008 của Thủ tướng Chính phủ về chế độ bảo hiểm y tế và trợ cấp mai táng đối với thanh niên xung phong thời kỳ kháng chiến chống Pháp",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/123-vbhn-bnnmt.signed.pdf",
+          "label": "Tải về 123-vbhn-bnnmt.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220554&classid=0",
+          "label": "Hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220534&classid=0",
+          "label": "Quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220532&classid=0",
+          "label": "Chính sách đặc thù về giống, vốn và công nghệ trong phát triển nuôi trồng, khai thác dược liệu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220516&classid=0",
+          "label": "Hướng dẫn thực hiện Quyết định số 01/2012/QĐ-TTg ngày 09/01/2012 của Thủ tướng Chính phủ về một số chính sách hỗ trợ việc áp dụng Quy trình thực hành sản xuất nông nghiệp tốt trong nông nghiệp, lâm nghiệp và thủy sản",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220515&classid=0",
+          "label": "Quy định việc cung cấp thông tin, cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về trồng trọt",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220512&classid=0",
+          "label": "Quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220509&classid=0",
+          "label": "Về quản lý an toàn đập, hồ chứa nước",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220504&classid=0",
+          "label": "Ban hành Quy chế phối hợp liên ngành phòng, chống tệ nạn mại dâm",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220482&classid=0",
+          "label": "Hướng dẫn thực hiện chế độ, chính sách đối với Cựu chiến binh theo quy định tại Nghị định số 157/2016/NĐ-CP ngày 24 tháng 11 năm 2016 của Chính phủ sửa đổi, bổ sung Nghị định số 150/2006/NĐ-CP ngày 12 tháng 12 năm 2006 quy định chi tiết và hướng dẫn thi hành một số điều Pháp lệnh Cựu chiến binh",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=220481&classid=0",
+          "label": "Hướng dẫn thực hiện Quyết định số 170/2008/QĐ-TTg ngày 18 tháng 12 năm 2008 của Thủ tướng Chính phủ về chế độ bảo hiểm y tế và trợ cấp mai táng đối với thanh niên xung phong thời kỳ kháng chiến chống Pháp",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?pageid=27160&docid=220533&classid=0",
+          "verification_status": "pending_review"
+        }
+      ],
+      "truncated": true,
+      "matched_urls": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+      ]
+    },
+    {
+      "artifact_id": "nd168_2024_part1",
+      "status": "resolved",
+      "pages": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "sha256": "e3524bf6fd899205802440b8dba5d8bfa4ef1213998a8681f62ec83d53392713",
+          "file": "source_pages/e3524bf6fd899205802440b8dba5d8bfa4ef1213998a8681f62ec83d53392713.html",
+          "retrieved_at": "2026-12-10T06:50:58.945101+00:00"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "sha256": "ba0de2247db94beefa67eb30ef10e8f45c4b20e4d101744066eb282ef57129da",
+          "file": "source_pages/ba0de2247db94beefa67eb30ef10e8f45c4b20e4d101744066eb282ef57129da.html",
+          "retrieved_at": "2026-12-10T06:50:59.065841+00:00"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "sha256": "50191d4b0b10c29aff2df8b31e5e7c6543e839c03057ae5e9723e4da554b84e8",
+          "file": "source_pages/50191d4b0b10c29aff2df8b31e5e7c6543e839c03057ae5e9723e4da554b84e8.html",
+          "retrieved_at": "2026-12-10T06:50:59.166513+00:00"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "label": "Công báo số 75 + 76 ngày 2025-01-16 75 + 76",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "label": "Công báo số 77 + 78 ngày 2025-01-16 77 + 78",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_75 + 76_168-2024-NĐ-CP.pdf 2025_75 + 76_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_77 + 78_168-2024-NĐ-CP.pdf 2025_77 + 78_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "label": "Công báo số 75 + 76 ngày 2025-01-16 75 + 76",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "label": "Công báo số 77 + 78 ngày 2025-01-16 77 + 78",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_75 + 76_168-2024-NĐ-CP.pdf 2025_75 + 76_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_77 + 78_168-2024-NĐ-CP.pdf 2025_77 + 78_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "label": "Công báo số 75 + 76 ngày 2025-01-16 75 + 76",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "label": "Công báo số 77 + 78 ngày 2025-01-16 77 + 78",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_75 + 76_168-2024-NĐ-CP.pdf 2025_75 + 76_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_77 + 78_168-2024-NĐ-CP.pdf 2025_77 + 78_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "verification_status": "pending_review"
+        }
+      ],
+      "truncated": true,
+      "matched_urls": [
+        "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf"
+      ]
+    },
+    {
+      "artifact_id": "nd168_2024_part2",
+      "status": "resolved",
+      "pages": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "sha256": "e3524bf6fd899205802440b8dba5d8bfa4ef1213998a8681f62ec83d53392713",
+          "file": "source_pages/e3524bf6fd899205802440b8dba5d8bfa4ef1213998a8681f62ec83d53392713.html",
+          "retrieved_at": "2026-12-10T06:50:58.945101+00:00"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "sha256": "ba0de2247db94beefa67eb30ef10e8f45c4b20e4d101744066eb282ef57129da",
+          "file": "source_pages/ba0de2247db94beefa67eb30ef10e8f45c4b20e4d101744066eb282ef57129da.html",
+          "retrieved_at": "2026-12-10T06:50:59.065841+00:00"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "sha256": "50191d4b0b10c29aff2df8b31e5e7c6543e839c03057ae5e9723e4da554b84e8",
+          "file": "source_pages/50191d4b0b10c29aff2df8b31e5e7c6543e839c03057ae5e9723e4da554b84e8.html",
+          "retrieved_at": "2026-12-10T06:50:59.166513+00:00"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "label": "Công báo số 75 + 76 ngày 2025-01-16 75 + 76",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "label": "Công báo số 77 + 78 ngày 2025-01-16 77 + 78",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_75 + 76_168-2024-NĐ-CP.pdf 2025_75 + 76_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_77 + 78_168-2024-NĐ-CP.pdf 2025_77 + 78_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "label": "Công báo số 75 + 76 ngày 2025-01-16 75 + 76",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "label": "Công báo số 77 + 78 ngày 2025-01-16 77 + 78",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_75 + 76_168-2024-NĐ-CP.pdf 2025_75 + 76_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_77 + 78_168-2024-NĐ-CP.pdf 2025_77 + 78_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54010.htm",
+          "label": "Công báo số 75 + 76 ngày 2025-01-16 75 + 76",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "label": "Công báo số 77 + 78 ngày 2025-01-16 77 + 78",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_75 + 76_168-2024-NĐ-CP.pdf 2025_75 + 76_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_77 + 78_168-2024-NĐ-CP.pdf 2025_77 + 78_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733/54013.htm",
+          "verification_status": "pending_review"
+        }
+      ],
+      "truncated": true,
+      "matched_urls": [
+        "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf"
+      ]
+    },
+    {
+      "artifact_id": "nd238_2026",
+      "status": "resolved",
+      "pages": [
+        {
+          "url": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "sha256": "6fd0792cbc0226339f6f5e330105c5c72e56c684bcd93485ed356a5446ed292b",
+          "file": "source_pages/6fd0792cbc0226339f6f5e330105c5c72e56c684bcd93485ed356a5446ed292b.html",
+          "retrieved_at": "2026-12-10T06:50:59.891539+00:00"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "sha256": "e2b4a372c52d323c53f9c663cc5da804717f9c70d82a46c3dfbfe4b3d50374f6",
+          "file": "source_pages/e2b4a372c52d323c53f9c663cc5da804717f9c70d82a46c3dfbfe4b3d50374f6.html",
+          "retrieved_at": "2026-12-10T06:51:00.012040+00:00"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "sha256": "0f6c38ab5a08b1d84cd63872085fb36a8a88bc1ac94e157862ae1a598e1ead65",
+          "file": "source_pages/0f6c38ab5a08b1d84cd63872085fb36a8a88bc1ac94e157862ae1a598e1ead65.html",
+          "retrieved_at": "2026-12-10T06:51:00.184748+00:00"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "sha256": "dcc4bcf78dabbdb1156e95fda7a6cf2c76a82f0807657d512e71ad32b6c76d1d",
+          "file": "source_pages/dcc4bcf78dabbdb1156e95fda7a6cf2c76a82f0807657d512e71ad32b6c76d1d.html",
+          "retrieved_at": "2026-12-10T06:51:00.268631+00:00"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/238-ndcp.signed.pdf",
+          "label": "Tải về 238-ndcp.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CР ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "label": "Quy định về số hóa hồ sơ, chia sẻ dữ liệu trong hoạt động thi hành tạm giữ, tạm giam, cấm đi khỏi nơi cư trú và thi hành án hình sự thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "label": "Quy định tiêu chí phân loại và tiêu chí, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập theo ngành, lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220546",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220529",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541",
+          "label": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220530",
+          "label": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2025/TT-BTP ngày 10 tháng 6 năm 2025 của Bộ trưởng Bộ Tư pháp quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tư pháp",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220540",
+          "label": "Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220526",
+          "label": "Quy định quản lý, sử dụng thiết bị phát tín hiệu của xe quân sự được quyền ưu tiên thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220507",
+          "label": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi của nhân viên bức xạ",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/437_2026_ndcp_08122026-signed.signed.pdf",
+          "label": "Tải về 437_2026_ndcp_08122026-signed.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "label": "Quy định về số hóa hồ sơ, chia sẻ dữ liệu trong hoạt động thi hành tạm giữ, tạm giam, cấm đi khỏi nơi cư trú và thi hành án hình sự thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "label": "Quy định tiêu chí phân loại và tiêu chí, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập theo ngành, lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220546",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220529",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541",
+          "label": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220530",
+          "label": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2025/TT-BTP ngày 10 tháng 6 năm 2025 của Bộ trưởng Bộ Tư pháp quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tư pháp",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220540",
+          "label": "Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220526",
+          "label": "Quy định quản lý, sử dụng thiết bị phát tín hiệu của xe quân sự được quyền ưu tiên thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220507",
+          "label": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi của nhân viên bức xạ",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220511",
+          "label": "Ban hành Quy chế quản lý hoạt động thông tin đối ngoại trên địa bàn tỉnh Lai Châu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/221-bqp.signed.pdf",
+          "label": "Tải về 221-bqp.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CР ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "label": "Quy định tiêu chí phân loại và tiêu chí, điều kiện thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập theo ngành, lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Văn hóa, Thể thao và Du lịch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220546",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220529",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541",
+          "label": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220530",
+          "label": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2025/TT-BTP ngày 10 tháng 6 năm 2025 của Bộ trưởng Bộ Tư pháp quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tư pháp",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220540",
+          "label": "Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220526",
+          "label": "Quy định quản lý, sử dụng thiết bị phát tín hiệu của xe quân sự được quyền ưu tiên thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220507",
+          "label": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi của nhân viên bức xạ",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220511",
+          "label": "Ban hành Quy chế quản lý hoạt động thông tin đối ngoại trên địa bàn tỉnh Lai Châu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/29-bvhttdl.signed.pdf",
+          "label": "Tải về 29-bvhttdl.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CР ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220555",
+          "label": "Quy định về số hóa hồ sơ, chia sẻ dữ liệu trong hoạt động thi hành tạm giữ, tạm giam, cấm đi khỏi nơi cư trú và thi hành án hình sự thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220546",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 52/2024/NĐ-СР ngày 15 tháng 5 năm 2024 của Chính phủ quy định về thanh toán không dùng tiền mặt",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220529",
+          "label": "Sửa đổi, bổ sung một số điều của Nghị định số 130/2024/NĐ-CP ngày 10 tháng 10 năm 2024 của Chính phủ quy định về thu phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220541",
+          "label": "Sửa đổi, bổ sung một số điều của 06 Nghị định trong lĩnh vực quân sự, quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220530",
+          "label": "Sửa đổi, bổ sung một số điều của Thông tư số 07/2025/TT-BTP ngày 10 tháng 6 năm 2025 của Bộ trưởng Bộ Tư pháp quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Tư pháp",
+          "kind": "related_document",
+          "relation_hint": "amendment",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220540",
+          "label": "Quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng cấp nước sạch",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220526",
+          "label": "Quy định quản lý, sử dụng thiết bị phát tín hiệu của xe quân sự được quyền ưu tiên thuộc phạm vi quản lý của Bộ Quốc phòng",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220507",
+          "label": "Quy định về thời giờ làm việc, thời giờ nghỉ ngơi của nhân viên bức xạ",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220511",
+          "label": "Ban hành Quy chế quản lý hoạt động thông tin đối ngoại trên địa bàn tỉnh Lai Châu",
+          "kind": "related_document",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?pageid=27160&docid=220553",
+          "verification_status": "pending_review"
+        }
+      ],
+      "truncated": true,
+      "matched_urls": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/238-ndcp.signed.pdf"
+      ]
+    }
+  ],
+  "note": "Link discovery is incomplete if any page failed or traversal was truncated; legal review is required."
+}

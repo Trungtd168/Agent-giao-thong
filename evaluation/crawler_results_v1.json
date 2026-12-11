@@ -1,0 +1,87 @@
+{
+  "mode": "download",
+  "success_count": 5,
+  "failure_count": 0,
+  "results": [
+    {
+      "artifact_id": "qcvn41_2024",
+      "status": "ok",
+      "sha256": "b6b99d0a0aeb13fe79072831857ece15bb254d8fb7817e80e4a2739a0d2145ce",
+      "file": "objects/b6b99d0a0aeb13fe79072831857ece15bb254d8fb7817e80e4a2739a0d2145ce.pdf",
+      "review_status": "pending_review",
+      "local_sha256": "b6b99d0a0aeb13fe79072831857ece15bb254d8fb7817e80e4a2739a0d2145ce",
+      "matches_local": true,
+      "version_count": 1
+    },
+    {
+      "artifact_id": "luat_ttatgt_vbhn55_2026",
+      "status": "ok",
+      "sha256": "9a20c8e616d444e3abe63c765a225d0797b7079c9a18e5fe7da0fc4f46847dac",
+      "file": "objects/9a20c8e616d444e3abe63c765a225d0797b7079c9a18e5fe7da0fc4f46847dac.pdf",
+      "review_status": "pending_review",
+      "local_sha256": "9a20c8e616d444e3abe63c765a225d0797b7079c9a18e5fe7da0fc4f46847dac",
+      "matches_local": true,
+      "version_count": 1
+    },
+    {
+      "artifact_id": "nd168_2024_part1",
+      "status": "ok",
+      "sha256": "d771ae0ac2c72f03ea5d5e97f5dd463dde73d2a6be8cb0187660873f5232664d",
+      "file": "objects/d771ae0ac2c72f03ea5d5e97f5dd463dde73d2a6be8cb0187660873f5232664d.pdf",
+      "review_status": "pending_review",
+      "local_sha256": "d771ae0ac2c72f03ea5d5e97f5dd463dde73d2a6be8cb0187660873f5232664d",
+      "matches_local": true,
+      "version_count": 1
+    },
+    {
+      "artifact_id": "nd168_2024_part2",
+      "status": "ok",
+      "sha256": "1d6debc31b4babd0a043a50d3732be1618734122ef00a6610c5483faad473496",
+      "file": "objects/1d6debc31b4babd0a043a50d3732be1618734122ef00a6610c5483faad473496.pdf",
+      "review_status": "pending_review",
+      "local_sha256": "1d6debc31b4babd0a043a50d3732be1618734122ef00a6610c5483faad473496",
+      "matches_local": true,
+      "version_count": 1
+    },
+    {
+      "artifact_id": "nd238_2026",
+      "status": "ok",
+      "sha256": "f132e2e941d4b0d704b9790b65dc451c8642062624030cfc24f7c8186f5d7d21",
+      "file": "objects/f132e2e941d4b0d704b9790b65dc451c8642062624030cfc24f7c8186f5d7d21.pdf",
+      "review_status": "pending_review",
+      "local_sha256": "e0a45c4b1fbb1ef3f2cb98031ebb20a27428802b50f02648cfccc4096ee89f2b",
+      "matches_local": false,
+      "version_count": 2
+    }
+  ],
+  "recorded_at": "2026-12-10T07:41:17.238883+00:00",
+  "python": "3.12.3",
+  "catalog": "crawler/catalog.json",
+  "archive": "data/snapshots",
+  "version_counts_before": {
+    "qcvn41_2024": 1,
+    "luat_ttatgt_vbhn55_2026": 1,
+    "nd168_2024_part1": 1,
+    "nd168_2024_part2": 1,
+    "nd238_2026": 2
+  },
+  "version_counts_after": {
+    "qcvn41_2024": 1,
+    "luat_ttatgt_vbhn55_2026": 1,
+    "nd168_2024_part1": 1,
+    "nd168_2024_part2": 1,
+    "nd238_2026": 2
+  },
+  "idempotent_versions": true,
+  "offline_success_count": 5,
+  "offline_failure_count": 0,
+  "legal_review_status": "pending_review",
+  "vbpl_access": {
+    "url": "https://vbpl.vn/",
+    "observed_http_status": 403
+  },
+  "remaining": [
+    "Đối chiếu đủ lịch sử sửa đổi trên CSDL VBPL và duyệt hiệu lực từng phần.",
+    "Đối chiếu trang bản NĐ238 từ Chính phủ khác hash bản cục bộ trước khi parse/chunk phục vụ."
+  ]
+}

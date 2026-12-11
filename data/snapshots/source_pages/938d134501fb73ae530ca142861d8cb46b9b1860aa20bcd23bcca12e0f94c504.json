@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-10T07:39:46.510911+00:00",
+  "results": [
+    {
+      "artifact_id": "qcvn41_2024",
+      "status": "resolved",
+      "pages": [
+        {
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "sha256": "9c96b07070541c860ee6bc76dbd898b68052987f81eb44ac178fc49abb2d42f1",
+          "file": "source_pages/9c96b07070541c860ee6bc76dbd898b68052987f81eb44ac178fc49abb2d42f1.html",
+          "retrieved_at": "2026-12-10T07:39:43.686383+00:00"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/51-bgtvt.pdf",
+          "label": "Tải về 51-bgtvt.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/51-bgtvt-kem.pdf",
+          "label": "Tải về 51-bgtvt-kem.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+          "verification_status": "pending_review"
+        }
+      ],
+      "truncated": false,
+      "matched_urls": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/51-bgtvt-kem.pdf"
+      ]
+    },
+    {
+      "artifact_id": "luat_ttatgt_vbhn55_2026",
+      "status": "resolved",
+      "pages": [
+        {
+          "url": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "sha256": "ad23b766f3007013e77459aa43a628234bc0dc54ceb83f1b0a3bfe19b2b67a1b",
+          "file": "source_pages/ad23b766f3007013e77459aa43a628234bc0dc54ceb83f1b0a3bfe19b2b67a1b.html",
+          "retrieved_at": "2026-12-10T07:39:44.898977+00:00"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "label": "Tải về 55-vbhn-vpqh.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+          "verification_status": "pending_review"
+        }
+      ],
+      "truncated": false,
+      "matched_urls": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+      ]
+    },
+    {
+      "artifact_id": "nd168_2024_part1",
+      "status": "resolved",
+      "pages": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "sha256": "a2632c9a62abd41184f2790bb3a3dc6eac7d173660493357fb8a3bb6bf0231db",
+          "file": "source_pages/a2632c9a62abd41184f2790bb3a3dc6eac7d173660493357fb8a3bb6bf0231db.html",
+          "retrieved_at": "2026-12-10T07:39:45.093430+00:00"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_75 + 76_168-2024-NĐ-CP.pdf 2025_75 + 76_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_77 + 78_168-2024-NĐ-CP.pdf 2025_77 + 78_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        }
+      ],
+      "truncated": false,
+      "matched_urls": [
+        "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf"
+      ]
+    },
+    {
+      "artifact_id": "nd168_2024_part2",
+      "status": "resolved",
+      "pages": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "sha256": "a2632c9a62abd41184f2790bb3a3dc6eac7d173660493357fb8a3bb6bf0231db",
+          "file": "source_pages/a2632c9a62abd41184f2790bb3a3dc6eac7d173660493357fb8a3bb6bf0231db.html",
+          "retrieved_at": "2026-12-10T07:39:45.093430+00:00"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_75 + 76_168-2024-NĐ-CP.pdf 2025_75 + 76_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+          "label": "2025_77 + 78_168-2024-NĐ-CP.pdf 2025_77 + 78_168-2024-NĐ-CP.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+          "verification_status": "pending_review"
+        }
+      ],
+      "truncated": false,
+      "matched_urls": [
+        "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf"
+      ]
+    },
+    {
+      "artifact_id": "nd238_2026",
+      "status": "resolved",
+      "pages": [
+        {
+          "url": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "sha256": "889d192ca063351d2e2dd824a702bb878a9f58291a2ecbf490b4069bc42cbd13",
+          "file": "source_pages/889d192ca063351d2e2dd824a702bb878a9f58291a2ecbf490b4069bc42cbd13.html",
+          "retrieved_at": "2026-12-10T07:39:46.501450+00:00"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/238-ndcp.signed.pdf",
+          "label": "Tải về 238-ndcp.signed.pdf",
+          "kind": "attachment",
+          "relation_hint": "unclassified",
+          "found_on": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+          "verification_status": "pending_review"
+        }
+      ],
+      "truncated": false,
+      "matched_urls": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/238-ndcp.signed.pdf"
+      ]
+    }
+  ],
+  "note": "Link discovery is incomplete if any page failed or traversal was truncated; legal review is required."
+}

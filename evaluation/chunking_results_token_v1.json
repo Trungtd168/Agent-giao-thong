@@ -1,0 +1,1688 @@
+{
+  "model": "BAAI/bge-m3",
+  "device": "cuda",
+  "batch_size": 4,
+  "test_file": "retrieval_test_v1.json",
+  "results": {
+    "fixed": {
+      "chunks": 496,
+      "avg_tokens": 510.5,
+      "max_tokens": 512,
+      "coverage": 1.0,
+      "hit@1": 0.3,
+      "hit@3": 0.5667,
+      "hit@5": 0.6667,
+      "hit@10": 0.7667,
+      "recall@1": 0.1767,
+      "recall@3": 0.44,
+      "recall@5": 0.5667,
+      "recall@10": 0.7133,
+      "mrr@10": 0.4606,
+      "ndcg@10": 0.4919,
+      "embedding_seconds": 55.57,
+      "search_ms_per_query": 0.363,
+      "details": [
+        {
+          "id": "sign_001",
+          "query": "Biển P.127 có ý nghĩa gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00097",
+            "qcvn41_2024_fixed_00024",
+            "qcvn41_2024_fixed_00096",
+            "qcvn41_2024_fixed_00100",
+            "qcvn41_2024_fixed_00039",
+            "qcvn41_2024_fixed_00119",
+            "qcvn41_2024_fixed_00099",
+            "qcvn41_2024_fixed_00092",
+            "qcvn41_2024_fixed_00023",
+            "qcvn41_2024_fixed_00095"
+          ]
+        },
+        {
+          "id": "sign_002",
+          "query": "Biển P.125 là biển gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 9,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00097",
+            "qcvn41_2024_fixed_00024",
+            "qcvn41_2024_fixed_00039",
+            "qcvn41_2024_fixed_00096",
+            "qcvn41_2024_fixed_00092",
+            "qcvn41_2024_fixed_00023",
+            "qcvn41_2024_fixed_00100",
+            "qcvn41_2024_fixed_00040",
+            "qcvn41_2024_fixed_00093",
+            "qcvn41_2024_fixed_00089"
+          ]
+        },
+        {
+          "id": "sign_003",
+          "query": "Biển P.130 có ý nghĩa gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00099",
+            "qcvn41_2024_fixed_00098",
+            "qcvn41_2024_fixed_00039",
+            "qcvn41_2024_fixed_00097",
+            "qcvn41_2024_fixed_00024",
+            "qcvn41_2024_fixed_00124",
+            "qcvn41_2024_fixed_00100",
+            "qcvn41_2024_fixed_00119",
+            "qcvn41_2024_fixed_00028",
+            "qcvn41_2024_fixed_00023"
+          ]
+        },
+        {
+          "id": "sign_004",
+          "query": "Biển DP.134 báo hiệu điều gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 8,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00100",
+            "qcvn41_2024_fixed_00026",
+            "qcvn41_2024_fixed_00024",
+            "qcvn41_2024_fixed_00097",
+            "qcvn41_2024_fixed_00124",
+            "qcvn41_2024_fixed_00101",
+            "qcvn41_2024_fixed_00198",
+            "qcvn41_2024_fixed_00099",
+            "qcvn41_2024_fixed_00028",
+            "qcvn41_2024_fixed_00022"
+          ]
+        },
+        {
+          "id": "sign_005",
+          "query": "Biển R.122 yêu cầu người điều khiển phương tiện làm gì?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00119",
+            "qcvn41_2024_fixed_00122",
+            "qcvn41_2024_fixed_00118",
+            "qcvn41_2024_fixed_00032",
+            "qcvn41_2024_fixed_00131",
+            "qcvn41_2024_fixed_00132",
+            "qcvn41_2024_fixed_00123",
+            "qcvn41_2024_fixed_00128",
+            "qcvn41_2024_fixed_00124",
+            "qcvn41_2024_fixed_00125"
+          ]
+        },
+        {
+          "id": "sign_006",
+          "query": "Biển R.306 quy định gì về tốc độ?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00123",
+            "qcvn41_2024_fixed_00122",
+            "qcvn41_2024_fixed_00030",
+            "qcvn41_2024_fixed_00024",
+            "qcvn41_2024_fixed_00033",
+            "qcvn41_2024_fixed_00095",
+            "qcvn41_2024_fixed_00121",
+            "qcvn41_2024_fixed_00097",
+            "qcvn41_2024_fixed_00100",
+            "qcvn41_2024_fixed_00096"
+          ]
+        },
+        {
+          "id": "sign_007",
+          "query": "Biển W.201 dùng để cảnh báo gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00111",
+            "qcvn41_2024_fixed_00026",
+            "qcvn41_2024_fixed_00118",
+            "qcvn41_2024_fixed_00028",
+            "qcvn41_2024_fixed_00110",
+            "qcvn41_2024_fixed_00113",
+            "qcvn41_2024_fixed_00114",
+            "qcvn41_2024_fixed_00108",
+            "qcvn41_2024_fixed_00027",
+            "qcvn41_2024_fixed_00104"
+          ]
+        },
+        {
+          "id": "sign_008",
+          "query": "Biển phụ S.501 dùng để làm gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 4,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00039",
+            "qcvn41_2024_fixed_00153",
+            "qcvn41_2024_fixed_00155",
+            "qcvn41_2024_fixed_00152",
+            "qcvn41_2024_fixed_00154",
+            "qcvn41_2024_fixed_00040",
+            "qcvn41_2024_fixed_00156",
+            "qcvn41_2024_fixed_00151",
+            "qcvn41_2024_fixed_00021",
+            "qcvn41_2024_fixed_00119"
+          ]
+        },
+        {
+          "id": "rule_001",
+          "query": "Khi có đồng thời hiệu lệnh người điều khiển giao thông, đèn, biển báo và vạch kẻ đường thì phải ưu tiên chấp hành theo thứ tự nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 10,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00006",
+            "qcvn41_2024_fixed_00009",
+            "luat_ttatgt_vbhn55_2026_fixed_00027",
+            "luat_ttatgt_vbhn55_2026_fixed_00016",
+            "qcvn41_2024_fixed_00030",
+            "qcvn41_2024_fixed_00011",
+            "luat_ttatgt_vbhn55_2026_fixed_00015",
+            "qcvn41_2024_fixed_00012",
+            "qcvn41_2024_fixed_00034",
+            "luat_ttatgt_vbhn55_2026_fixed_00014"
+          ]
+        },
+        {
+          "id": "rule_002",
+          "query": "Gặp đèn vàng thì người điều khiển phương tiện phải làm gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00008",
+            "qcvn41_2024_fixed_00007",
+            "luat_ttatgt_vbhn55_2026_fixed_00015",
+            "qcvn41_2024_fixed_00009",
+            "luat_ttatgt_vbhn55_2026_fixed_00028",
+            "qcvn41_2024_fixed_00006",
+            "luat_ttatgt_vbhn55_2026_fixed_00025",
+            "qcvn41_2024_fixed_00010",
+            "luat_ttatgt_vbhn55_2026_fixed_00023",
+            "luat_ttatgt_vbhn55_2026_fixed_00024"
+          ]
+        },
+        {
+          "id": "rule_003",
+          "query": "Nếu biển báo tạm thời và biển báo cố định có ý nghĩa khác nhau thì phải chấp hành biển nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00019",
+            "qcvn41_2024_fixed_00006",
+            "qcvn41_2024_fixed_00018",
+            "qcvn41_2024_fixed_00148",
+            "qcvn41_2024_fixed_00030",
+            "qcvn41_2024_fixed_00119",
+            "qcvn41_2024_fixed_00152",
+            "qcvn41_2024_fixed_00122",
+            "qcvn41_2024_fixed_00155",
+            "qcvn41_2024_fixed_00108"
+          ]
+        },
+        {
+          "id": "rule_004",
+          "query": "Khi chuyển làn, mỗi lần được phép chuyển bao nhiêu làn?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 5,
+          "top_chunk_ids": [
+            "qcvn41_2024_fixed_00129",
+            "qcvn41_2024_fixed_00163",
+            "nd168_2024_fixed_00011",
+            "qcvn41_2024_fixed_00167",
+            "luat_ttatgt_vbhn55_2026_fixed_00018",
+            "qcvn41_2024_fixed_00164",
+            "qcvn41_2024_fixed_00130",
+            "qcvn41_2024_fixed_00131",
+            "qcvn41_2024_fixed_00203",
+            "luat_ttatgt_vbhn55_2026_fixed_00020"
+          ]
+        },
+        {
+          "id": "rule_005",
+          "query": "Có được vượt xe trong hầm đường bộ không?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 5,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_fixed_00026",
+            "luat_ttatgt_vbhn55_2026_fixed_00019",
+            "qcvn41_2024_fixed_00142",
+            "luat_ttatgt_vbhn55_2026_fixed_00018",
+            "luat_ttatgt_vbhn55_2026_fixed_00020",
+            "nd168_2024_fixed_00024",
+            "nd168_2024_fixed_00013",
+            "qcvn41_2024_fixed_00134",
+            "nd168_2024_fixed_00015",
+            "luat_ttatgt_vbhn55_2026_fixed_00024"
+          ]
+        },
+        {
+          "id": "rule_006",
+          "query": "Những nơi nào không được quay đầu xe?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_fixed_00020",
+            "qcvn41_2024_fixed_00102",
+            "nd168_2024_fixed_00032",
+            "nd168_2024_fixed_00015",
+            "nd168_2024_fixed_00023",
+            "luat_ttatgt_vbhn55_2026_fixed_00021",
+            "qcvn41_2024_fixed_00093",
+            "qcvn41_2024_fixed_00092",
+            "qcvn41_2024_fixed_00121",
+            "qcvn41_2024_fixed_00101"
+          ]
+        },
+        {
+          "id": "rule_007",
+          "query": "Có được dừng hoặc đỗ xe trong phạm vi 5 mét tính từ mép đường giao nhau không?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00030",
+            "luat_ttatgt_vbhn55_2026_fixed_00022",
+            "qcvn41_2024_fixed_00176",
+            "luat_ttatgt_vbhn55_2026_fixed_00021",
+            "qcvn41_2024_fixed_00177",
+            "nd168_2024_fixed_00012",
+            "nd168_2024_fixed_00013",
+            "nd168_2024_fixed_00015",
+            "nd168_2024_fixed_00022",
+            "nd168_2024_fixed_00032"
+          ]
+        },
+        {
+          "id": "penalty_001",
+          "query": "Ô tô chạy quá tốc độ từ 5 km/h đến dưới 10 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00039",
+            "nd168_2024_fixed_00014",
+            "nd168_2024_fixed_00018",
+            "nd168_2024_fixed_00027",
+            "nd168_2024_fixed_00026",
+            "nd168_2024_fixed_00038",
+            "nd168_2024_fixed_00032",
+            "nd168_2024_fixed_00035",
+            "nd168_2024_fixed_00016",
+            "nd168_2024_fixed_00031"
+          ]
+        },
+        {
+          "id": "penalty_002",
+          "query": "Ô tô chạy vượt tốc độ cho phép 15 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00018",
+            "nd168_2024_fixed_00038",
+            "nd168_2024_fixed_00039",
+            "nd168_2024_fixed_00027",
+            "nd168_2024_fixed_00035",
+            "nd168_2024_fixed_00020",
+            "nd168_2024_fixed_00105",
+            "nd168_2024_fixed_00097",
+            "nd168_2024_fixed_00106",
+            "nd168_2024_fixed_00034"
+          ]
+        },
+        {
+          "id": "penalty_003",
+          "query": "Ô tô chạy quá tốc độ trên 20 km/h đến 35 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00018",
+            "nd168_2024_fixed_00045",
+            "nd168_2024_fixed_00038",
+            "nd168_2024_fixed_00105",
+            "nd168_2024_fixed_00035",
+            "nd168_2024_fixed_00032",
+            "nd168_2024_fixed_00019",
+            "nd168_2024_fixed_00027",
+            "nd168_2024_fixed_00026",
+            "nd168_2024_fixed_00096"
+          ]
+        },
+        {
+          "id": "penalty_004",
+          "query": "Ô tô vượt đèn đỏ bị phạt bao nhiêu?",
+          "relevant_chunks": 5,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00018",
+            "nd168_2024_fixed_00038",
+            "nd168_2024_fixed_00016",
+            "nd168_2024_fixed_00026",
+            "nd168_2024_fixed_00039",
+            "nd168_2024_fixed_00019",
+            "nd168_2024_fixed_00010",
+            "nd168_2024_fixed_00014",
+            "nd168_2024_fixed_00037",
+            "nd168_2024_fixed_00036"
+          ]
+        },
+        {
+          "id": "penalty_005",
+          "query": "Đang lái ô tô mà dùng tay cầm điện thoại thì bị phạt bao nhiêu?",
+          "relevant_chunks": 5,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00017",
+            "nd168_2024_fixed_00037",
+            "nd168_2024_fixed_00014",
+            "nd238_2026_fixed_00009",
+            "nd168_2024_fixed_00020",
+            "nd168_2024_fixed_00018",
+            "nd168_2024_fixed_00092",
+            "nd168_2024_fixed_00010",
+            "nd168_2024_fixed_00016",
+            "nd168_2024_fixed_00019"
+          ]
+        },
+        {
+          "id": "penalty_006",
+          "query": "Lái ô tô có nồng độ cồn chưa vượt quá 50 mg/100 ml máu hoặc 0,25 mg/l khí thở bị phạt bao nhiêu?",
+          "relevant_chunks": 5,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00038",
+            "nd168_2024_fixed_00018",
+            "nd168_2024_fixed_00020",
+            "nd168_2024_fixed_00036",
+            "nd168_2024_fixed_00019",
+            "nd168_2024_fixed_00034",
+            "nd168_2024_fixed_00027",
+            "nd168_2024_fixed_00037",
+            "nd168_2024_fixed_00054",
+            "nd168_2024_fixed_00025"
+          ]
+        },
+        {
+          "id": "penalty_007",
+          "query": "Lái ô tô có nồng độ cồn vượt quá 0,4 mg/l khí thở bị phạt bao nhiêu?",
+          "relevant_chunks": 5,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00018",
+            "nd168_2024_fixed_00038",
+            "nd168_2024_fixed_00020",
+            "nd168_2024_fixed_00027",
+            "nd168_2024_fixed_00036",
+            "nd168_2024_fixed_00034",
+            "nd168_2024_fixed_00035",
+            "nd168_2024_fixed_00019",
+            "nd168_2024_fixed_00031",
+            "nd168_2024_fixed_00037"
+          ]
+        },
+        {
+          "id": "penalty_008",
+          "query": "Xe máy chạy quá tốc độ từ 10 km/h đến 20 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00087",
+            "nd168_2024_fixed_00039",
+            "nd168_2024_fixed_00032",
+            "nd168_2024_fixed_00027",
+            "nd168_2024_fixed_00036",
+            "nd168_2024_fixed_00092",
+            "nd168_2024_fixed_00019",
+            "nd168_2024_fixed_00018",
+            "nd168_2024_fixed_00038",
+            "nd168_2024_fixed_00035"
+          ]
+        },
+        {
+          "id": "penalty_009",
+          "query": "Xe máy vượt đèn đỏ bị phạt bao nhiêu?",
+          "relevant_chunks": 5,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00038",
+            "nd168_2024_fixed_00036",
+            "nd168_2024_fixed_00037",
+            "nd168_2024_fixed_00018",
+            "nd168_2024_fixed_00087",
+            "nd168_2024_fixed_00016",
+            "nd168_2024_fixed_00039",
+            "nd168_2024_fixed_00026",
+            "nd168_2024_fixed_00021",
+            "nd168_2024_fixed_00029"
+          ]
+        },
+        {
+          "id": "penalty_010",
+          "query": "Đang điều khiển xe máy mà dùng tay cầm điện thoại thì bị phạt bao nhiêu?",
+          "relevant_chunks": 5,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd168_2024_fixed_00017",
+            "nd168_2024_fixed_00037",
+            "nd168_2024_fixed_00036",
+            "nd168_2024_fixed_00092",
+            "nd168_2024_fixed_00058",
+            "nd168_2024_fixed_00087",
+            "nd168_2024_fixed_00060",
+            "nd168_2024_fixed_00041",
+            "nd168_2024_fixed_00029",
+            "nd168_2024_fixed_00038"
+          ]
+        },
+        {
+          "id": "amendment_001",
+          "query": "Theo quy định sửa đổi năm 2026, chở trẻ dưới 10 tuổi và thấp dưới 1,35 m trên ô tô mà không dùng thiết bị an toàn phù hợp bị xử lý thế nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd238_2026_fixed_00002",
+            "nd168_2024_fixed_00014",
+            "luat_ttatgt_vbhn55_2026_fixed_00051",
+            "nd238_2026_fixed_00008",
+            "luat_ttatgt_vbhn55_2026_fixed_00050",
+            "nd168_2024_fixed_00083",
+            "luat_ttatgt_vbhn55_2026_fixed_00097",
+            "nd168_2024_fixed_00082",
+            "nd238_2026_fixed_00009",
+            "nd238_2026_fixed_00005"
+          ]
+        },
+        {
+          "id": "amendment_002",
+          "query": "Nghị định 238/2026/NĐ-CP có hiệu lực từ ngày nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd238_2026_fixed_00001",
+            "nd238_2026_fixed_00017",
+            "luat_ttatgt_vbhn55_2026_fixed_00097",
+            "nd168_2024_fixed_00148",
+            "luat_ttatgt_vbhn55_2026_fixed_00098",
+            "luat_ttatgt_vbhn55_2026_fixed_00099",
+            "luat_ttatgt_vbhn55_2026_fixed_00070",
+            "nd168_2024_fixed_00147",
+            "nd238_2026_fixed_00015",
+            "luat_ttatgt_vbhn55_2026_fixed_00001"
+          ]
+        },
+        {
+          "id": "amendment_003",
+          "query": "Quy định xử phạt liên quan đến thiết bị ghi nhận hình ảnh người lái xe đối với một số xe kinh doanh vận tải có hiệu lực từ khi nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd238_2026_fixed_00015",
+            "luat_ttatgt_vbhn55_2026_fixed_00098",
+            "luat_ttatgt_vbhn55_2026_fixed_00036",
+            "nd168_2024_fixed_00126",
+            "luat_ttatgt_vbhn55_2026_fixed_00097",
+            "nd238_2026_fixed_00005",
+            "nd238_2026_fixed_00009",
+            "nd168_2024_fixed_00079",
+            "nd168_2024_fixed_00127",
+            "nd168_2024_fixed_00128"
+          ]
+        },
+        {
+          "id": "amendment_004",
+          "query": "Quy định xử phạt liên quan đến thiết bị ghi nhận hình ảnh khoang chở khách có hiệu lực từ khi nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd238_2026_fixed_00015",
+            "luat_ttatgt_vbhn55_2026_fixed_00098",
+            "luat_ttatgt_vbhn55_2026_fixed_00036",
+            "nd238_2026_fixed_00005",
+            "nd238_2026_fixed_00008",
+            "nd168_2024_fixed_00126",
+            "luat_ttatgt_vbhn55_2026_fixed_00097",
+            "nd238_2026_fixed_00002",
+            "luat_ttatgt_vbhn55_2026_fixed_00012",
+            "nd238_2026_fixed_00009"
+          ]
+        },
+        {
+          "id": "amendment_005",
+          "query": "Một hành vi vi phạm xảy ra và kết thúc trước khi Nghị định 238/2026 có hiệu lực nhưng sau đó mới bị phát hiện thì áp dụng nghị định nào để xử phạt?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd238_2026_fixed_00001",
+            "nd238_2026_fixed_00017",
+            "nd168_2024_fixed_00128",
+            "nd168_2024_fixed_00148",
+            "nd168_2024_fixed_00127",
+            "nd168_2024_fixed_00117",
+            "nd238_2026_fixed_00015",
+            "nd168_2024_fixed_00123",
+            "nd168_2024_fixed_00001",
+            "nd168_2024_fixed_00147"
+          ]
+        }
+      ]
+    },
+    "recursive": {
+      "chunks": 749,
+      "avg_tokens": 327.9,
+      "max_tokens": 508,
+      "coverage": 1.0,
+      "hit@1": 0.1667,
+      "hit@3": 0.4667,
+      "hit@5": 0.6333,
+      "hit@10": 0.7667,
+      "recall@1": 0.1417,
+      "recall@3": 0.4,
+      "recall@5": 0.5333,
+      "recall@10": 0.6556,
+      "mrr@10": 0.3403,
+      "ndcg@10": 0.4007,
+      "embedding_seconds": 57.42,
+      "search_ms_per_query": 2.116,
+      "details": [
+        {
+          "id": "sign_001",
+          "query": "Biển P.127 có ý nghĩa gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00144",
+            "qcvn41_2024_recursive_00142",
+            "qcvn41_2024_recursive_00038",
+            "qcvn41_2024_recursive_00145",
+            "qcvn41_2024_recursive_00178",
+            "qcvn41_2024_recursive_00036",
+            "qcvn41_2024_recursive_00057",
+            "qcvn41_2024_recursive_00182",
+            "qcvn41_2024_recursive_00148",
+            "qcvn41_2024_recursive_00041"
+          ]
+        },
+        {
+          "id": "sign_002",
+          "query": "Biển P.125 là biển gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00038",
+            "qcvn41_2024_recursive_00057",
+            "qcvn41_2024_recursive_00144",
+            "qcvn41_2024_recursive_00037",
+            "qcvn41_2024_recursive_00148",
+            "qcvn41_2024_recursive_00142",
+            "qcvn41_2024_recursive_00036",
+            "qcvn41_2024_recursive_00320",
+            "qcvn41_2024_recursive_00145",
+            "qcvn41_2024_recursive_00129"
+          ]
+        },
+        {
+          "id": "sign_003",
+          "query": "Biển P.130 có ý nghĩa gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00146",
+            "qcvn41_2024_recursive_00036",
+            "qcvn41_2024_recursive_00038",
+            "qcvn41_2024_recursive_00148",
+            "qcvn41_2024_recursive_00035",
+            "qcvn41_2024_recursive_00225",
+            "qcvn41_2024_recursive_00144",
+            "qcvn41_2024_recursive_00182",
+            "qcvn41_2024_recursive_00178",
+            "qcvn41_2024_recursive_00147"
+          ]
+        },
+        {
+          "id": "sign_004",
+          "query": "Biển DP.134 báo hiệu điều gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00148",
+            "qcvn41_2024_recursive_00149",
+            "qcvn41_2024_recursive_00038",
+            "qcvn41_2024_recursive_00036",
+            "qcvn41_2024_recursive_00041",
+            "qcvn41_2024_recursive_00035",
+            "qcvn41_2024_recursive_00145",
+            "qcvn41_2024_recursive_00047",
+            "qcvn41_2024_recursive_00146",
+            "qcvn41_2024_recursive_00178"
+          ]
+        },
+        {
+          "id": "sign_005",
+          "query": "Biển R.122 yêu cầu người điều khiển phương tiện làm gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00178",
+            "qcvn41_2024_recursive_00182",
+            "qcvn41_2024_recursive_00047",
+            "qcvn41_2024_recursive_00195",
+            "qcvn41_2024_recursive_00190",
+            "qcvn41_2024_recursive_00194",
+            "qcvn41_2024_recursive_00183",
+            "qcvn41_2024_recursive_00185",
+            "qcvn41_2024_recursive_00034",
+            "qcvn41_2024_recursive_00148"
+          ]
+        },
+        {
+          "id": "sign_006",
+          "query": "Biển R.306 quy định gì về tốc độ?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00183",
+            "qcvn41_2024_recursive_00144",
+            "qcvn41_2024_recursive_00043",
+            "qcvn41_2024_recursive_00139",
+            "qcvn41_2024_recursive_00184",
+            "qcvn41_2024_recursive_00182",
+            "qcvn41_2024_recursive_00044",
+            "qcvn41_2024_recursive_00185",
+            "qcvn41_2024_recursive_00142",
+            "qcvn41_2024_recursive_00047"
+          ]
+        },
+        {
+          "id": "sign_007",
+          "query": "Biển W.201 dùng để cảnh báo gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00039",
+            "qcvn41_2024_recursive_00040",
+            "qcvn41_2024_recursive_00153",
+            "qcvn41_2024_recursive_00172",
+            "qcvn41_2024_recursive_00164",
+            "qcvn41_2024_recursive_00167",
+            "qcvn41_2024_recursive_00171",
+            "qcvn41_2024_recursive_00162",
+            "qcvn41_2024_recursive_00177",
+            "qcvn41_2024_recursive_00169"
+          ]
+        },
+        {
+          "id": "sign_008",
+          "query": "Biển phụ S.501 dùng để làm gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00057",
+            "qcvn41_2024_recursive_00227",
+            "qcvn41_2024_recursive_00225",
+            "qcvn41_2024_recursive_00229",
+            "qcvn41_2024_recursive_00228",
+            "qcvn41_2024_recursive_00056",
+            "qcvn41_2024_recursive_00037",
+            "qcvn41_2024_recursive_00205",
+            "qcvn41_2024_recursive_00231",
+            "qcvn41_2024_recursive_00038"
+          ]
+        },
+        {
+          "id": "rule_001",
+          "query": "Khi có đồng thời hiệu lệnh người điều khiển giao thông, đèn, biển báo và vạch kẻ đường thì phải ưu tiên chấp hành theo thứ tự nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00009",
+            "qcvn41_2024_recursive_00010",
+            "luat_ttatgt_vbhn55_2026_recursive_00039",
+            "nd168_2024_recursive_00042",
+            "luat_ttatgt_vbhn55_2026_recursive_00021",
+            "qcvn41_2024_recursive_00200",
+            "luat_ttatgt_vbhn55_2026_recursive_00036",
+            "qcvn41_2024_recursive_00014",
+            "luat_ttatgt_vbhn55_2026_recursive_00023",
+            "luat_ttatgt_vbhn55_2026_recursive_00121"
+          ]
+        },
+        {
+          "id": "rule_002",
+          "query": "Gặp đèn vàng thì người điều khiển phương tiện phải làm gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 6,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00012",
+            "qcvn41_2024_recursive_00010",
+            "luat_ttatgt_vbhn55_2026_recursive_00036",
+            "qcvn41_2024_recursive_00013",
+            "qcvn41_2024_recursive_00014",
+            "luat_ttatgt_vbhn55_2026_recursive_00021",
+            "qcvn41_2024_recursive_00011",
+            "luat_ttatgt_vbhn55_2026_recursive_00039",
+            "luat_ttatgt_vbhn55_2026_recursive_00033",
+            "qcvn41_2024_recursive_00016"
+          ]
+        },
+        {
+          "id": "rule_003",
+          "query": "Nếu biển báo tạm thời và biển báo cố định có ý nghĩa khác nhau thì phải chấp hành biển nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00009",
+            "qcvn41_2024_recursive_00178",
+            "luat_ttatgt_vbhn55_2026_recursive_00023",
+            "qcvn41_2024_recursive_00036",
+            "qcvn41_2024_recursive_00057",
+            "qcvn41_2024_recursive_00225",
+            "qcvn41_2024_recursive_00043",
+            "qcvn41_2024_recursive_00028",
+            "qcvn41_2024_recursive_00026",
+            "qcvn41_2024_recursive_00148"
+          ]
+        },
+        {
+          "id": "rule_004",
+          "query": "Khi chuyển làn, mỗi lần được phép chuyển bao nhiêu làn?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 6,
+          "top_chunk_ids": [
+            "qcvn41_2024_recursive_00242",
+            "qcvn41_2024_recursive_00243",
+            "qcvn41_2024_recursive_00249",
+            "qcvn41_2024_recursive_00252",
+            "qcvn41_2024_recursive_00245",
+            "luat_ttatgt_vbhn55_2026_recursive_00025",
+            "luat_ttatgt_vbhn55_2026_recursive_00026",
+            "qcvn41_2024_recursive_00008",
+            "nd168_2024_recursive_00017",
+            "nd168_2024_recursive_00039"
+          ]
+        },
+        {
+          "id": "rule_005",
+          "query": "Có được vượt xe trong hầm đường bộ không?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_recursive_00038",
+            "qcvn41_2024_recursive_00211",
+            "luat_ttatgt_vbhn55_2026_recursive_00027",
+            "luat_ttatgt_vbhn55_2026_recursive_00039",
+            "luat_ttatgt_vbhn55_2026_recursive_00026",
+            "nd168_2024_recursive_00022",
+            "luat_ttatgt_vbhn55_2026_recursive_00044",
+            "qcvn41_2024_recursive_00199",
+            "qcvn41_2024_recursive_00139",
+            "luat_ttatgt_vbhn55_2026_recursive_00019"
+          ]
+        },
+        {
+          "id": "rule_006",
+          "query": "Những nơi nào không được quay đầu xe?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00052",
+            "nd168_2024_recursive_00023",
+            "luat_ttatgt_vbhn55_2026_recursive_00029",
+            "qcvn41_2024_recursive_00137",
+            "nd168_2024_recursive_00026",
+            "qcvn41_2024_recursive_00136",
+            "qcvn41_2024_recursive_00034",
+            "qcvn41_2024_recursive_00205",
+            "nd168_2024_recursive_00051",
+            "qcvn41_2024_recursive_00151"
+          ]
+        },
+        {
+          "id": "rule_007",
+          "query": "Có được dừng hoặc đỗ xe trong phạm vi 5 mét tính từ mép đường giao nhau không?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 5,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00019",
+            "qcvn41_2024_recursive_00263",
+            "nd168_2024_recursive_00049",
+            "luat_ttatgt_vbhn55_2026_recursive_00032",
+            "luat_ttatgt_vbhn55_2026_recursive_00031",
+            "qcvn41_2024_recursive_00261",
+            "luat_ttatgt_vbhn55_2026_recursive_00034",
+            "nd168_2024_recursive_00036",
+            "nd168_2024_recursive_00048",
+            "qcvn41_2024_recursive_00262"
+          ]
+        },
+        {
+          "id": "penalty_001",
+          "query": "Ô tô chạy quá tốc độ từ 5 km/h đến dưới 10 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": 4,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00029",
+            "nd168_2024_recursive_00063",
+            "nd168_2024_recursive_00043",
+            "nd168_2024_recursive_00018",
+            "nd168_2024_recursive_00105",
+            "nd168_2024_recursive_00027",
+            "nd168_2024_recursive_00050",
+            "nd168_2024_recursive_00055",
+            "nd168_2024_recursive_00154",
+            "nd168_2024_recursive_00039"
+          ]
+        },
+        {
+          "id": "penalty_002",
+          "query": "Ô tô chạy vượt tốc độ cho phép 15 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00043",
+            "nd168_2024_recursive_00027",
+            "nd168_2024_recursive_00031",
+            "nd168_2024_recursive_00174",
+            "nd168_2024_recursive_00063",
+            "nd168_2024_recursive_00055",
+            "nd168_2024_recursive_00162",
+            "nd168_2024_recursive_00071",
+            "nd168_2024_recursive_00018",
+            "nd168_2024_recursive_00104"
+          ]
+        },
+        {
+          "id": "penalty_003",
+          "query": "Ô tô chạy quá tốc độ trên 20 km/h đến 35 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00043",
+            "nd168_2024_recursive_00027",
+            "nd168_2024_recursive_00176",
+            "nd168_2024_recursive_00147",
+            "nd168_2024_recursive_00029",
+            "nd168_2024_recursive_00031",
+            "nd168_2024_recursive_00063",
+            "nd168_2024_recursive_00162",
+            "nd168_2024_recursive_00055",
+            "nd168_2024_recursive_00105"
+          ]
+        },
+        {
+          "id": "penalty_004",
+          "query": "Ô tô vượt đèn đỏ bị phạt bao nhiêu?",
+          "relevant_chunks": 4,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00055",
+            "nd168_2024_recursive_00039",
+            "nd168_2024_recursive_00027",
+            "nd168_2024_recursive_00173",
+            "nd168_2024_recursive_00063",
+            "nd168_2024_recursive_00051",
+            "nd168_2024_recursive_00061",
+            "nd168_2024_recursive_00178",
+            "nd168_2024_recursive_00043",
+            "nd168_2024_recursive_00104"
+          ]
+        },
+        {
+          "id": "penalty_005",
+          "query": "Đang lái ô tô mà dùng tay cầm điện thoại thì bị phạt bao nhiêu?",
+          "relevant_chunks": 3,
+          "first_relevant_rank": 10,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00015",
+            "nd168_2024_recursive_00021",
+            "nd168_2024_recursive_00155",
+            "nd168_2024_recursive_00158",
+            "nd168_2024_recursive_00108",
+            "nd168_2024_recursive_00043",
+            "nd168_2024_recursive_00050",
+            "nd168_2024_recursive_00134",
+            "nd168_2024_recursive_00154",
+            "nd168_2024_recursive_00039"
+          ]
+        },
+        {
+          "id": "penalty_006",
+          "query": "Lái ô tô có nồng độ cồn chưa vượt quá 50 mg/100 ml máu hoặc 0,25 mg/l khí thở bị phạt bao nhiêu?",
+          "relevant_chunks": 4,
+          "first_relevant_rank": 5,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00062",
+            "nd168_2024_recursive_00063",
+            "nd168_2024_recursive_00031",
+            "nd168_2024_recursive_00043",
+            "nd168_2024_recursive_00061",
+            "nd168_2024_recursive_00029",
+            "nd168_2024_recursive_00055",
+            "nd168_2024_recursive_00041",
+            "nd168_2024_recursive_00027",
+            "nd168_2024_recursive_00057"
+          ]
+        },
+        {
+          "id": "penalty_007",
+          "query": "Lái ô tô có nồng độ cồn vượt quá 0,4 mg/l khí thở bị phạt bao nhiêu?",
+          "relevant_chunks": 4,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00062",
+            "nd168_2024_recursive_00063",
+            "nd168_2024_recursive_00031",
+            "nd168_2024_recursive_00043",
+            "nd168_2024_recursive_00061",
+            "nd168_2024_recursive_00055",
+            "nd168_2024_recursive_00159",
+            "nd168_2024_recursive_00097",
+            "nd168_2024_recursive_00029",
+            "nd168_2024_recursive_00057"
+          ]
+        },
+        {
+          "id": "penalty_008",
+          "query": "Xe máy chạy quá tốc độ từ 10 km/h đến 20 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": null,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00154",
+            "nd168_2024_recursive_00063",
+            "nd168_2024_recursive_00029",
+            "nd168_2024_recursive_00043",
+            "nd168_2024_recursive_00088",
+            "nd168_2024_recursive_00059",
+            "nd168_2024_recursive_00147",
+            "nd168_2024_recursive_00061",
+            "nd168_2024_recursive_00146",
+            "nd168_2024_recursive_00018"
+          ]
+        },
+        {
+          "id": "penalty_009",
+          "query": "Xe máy vượt đèn đỏ bị phạt bao nhiêu?",
+          "relevant_chunks": 4,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00059",
+            "nd168_2024_recursive_00061",
+            "nd168_2024_recursive_00063",
+            "nd168_2024_recursive_00146",
+            "nd168_2024_recursive_00039",
+            "nd168_2024_recursive_00051",
+            "nd168_2024_recursive_00024",
+            "nd168_2024_recursive_00088",
+            "nd168_2024_recursive_00178",
+            "nd168_2024_recursive_00144"
+          ]
+        },
+        {
+          "id": "penalty_010",
+          "query": "Đang điều khiển xe máy mà dùng tay cầm điện thoại thì bị phạt bao nhiêu?",
+          "relevant_chunks": 3,
+          "first_relevant_rank": 8,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00088",
+            "nd168_2024_recursive_00154",
+            "nd168_2024_recursive_00098",
+            "nd168_2024_recursive_00015",
+            "nd168_2024_recursive_00155",
+            "nd168_2024_recursive_00158",
+            "nd168_2024_recursive_00097",
+            "nd168_2024_recursive_00059",
+            "nd168_2024_recursive_00146",
+            "nd168_2024_recursive_00096"
+          ]
+        },
+        {
+          "id": "amendment_001",
+          "query": "Theo quy định sửa đổi năm 2026, chở trẻ dưới 10 tuổi và thấp dưới 1,35 m trên ô tô mà không dùng thiết bị an toàn phù hợp bị xử lý thế nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd238_2026_recursive_00003",
+            "nd168_2024_recursive_00129",
+            "nd168_2024_recursive_00138",
+            "luat_ttatgt_vbhn55_2026_recursive_00073",
+            "nd168_2024_recursive_00021",
+            "nd238_2026_recursive_00011",
+            "nd238_2026_recursive_00009",
+            "luat_ttatgt_vbhn55_2026_recursive_00074",
+            "nd238_2026_recursive_00007",
+            "nd168_2024_recursive_00209"
+          ]
+        },
+        {
+          "id": "amendment_002",
+          "query": "Nghị định 238/2026/NĐ-CP có hiệu lực từ ngày nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 4,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00242",
+            "nd238_2026_recursive_00001",
+            "luat_ttatgt_vbhn55_2026_recursive_00141",
+            "nd238_2026_recursive_00024",
+            "nd168_2024_recursive_00243",
+            "luat_ttatgt_vbhn55_2026_recursive_00142",
+            "luat_ttatgt_vbhn55_2026_recursive_00102",
+            "luat_ttatgt_vbhn55_2026_recursive_00100",
+            "luat_ttatgt_vbhn55_2026_recursive_00068",
+            "luat_ttatgt_vbhn55_2026_recursive_00124"
+          ]
+        },
+        {
+          "id": "amendment_003",
+          "query": "Quy định xử phạt liên quan đến thiết bị ghi nhận hình ảnh người lái xe đối với một số xe kinh doanh vận tải có hiệu lực từ khi nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_recursive_00141",
+            "luat_ttatgt_vbhn55_2026_recursive_00052",
+            "nd238_2026_recursive_00021",
+            "nd168_2024_recursive_00108",
+            "nd238_2026_recursive_00007",
+            "nd168_2024_recursive_00207",
+            "luat_ttatgt_vbhn55_2026_recursive_00053",
+            "nd168_2024_recursive_00134",
+            "nd168_2024_recursive_00132",
+            "nd168_2024_recursive_00209"
+          ]
+        },
+        {
+          "id": "amendment_004",
+          "query": "Quy định xử phạt liên quan đến thiết bị ghi nhận hình ảnh khoang chở khách có hiệu lực từ khi nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 4,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_recursive_00052",
+            "luat_ttatgt_vbhn55_2026_recursive_00141",
+            "luat_ttatgt_vbhn55_2026_recursive_00017",
+            "nd238_2026_recursive_00021",
+            "nd238_2026_recursive_00002",
+            "nd238_2026_recursive_00022",
+            "nd238_2026_recursive_00007",
+            "luat_ttatgt_vbhn55_2026_recursive_00118",
+            "nd238_2026_recursive_00006",
+            "nd168_2024_recursive_00108"
+          ]
+        },
+        {
+          "id": "amendment_005",
+          "query": "Một hành vi vi phạm xảy ra và kết thúc trước khi Nghị định 238/2026 có hiệu lực nhưng sau đó mới bị phát hiện thì áp dụng nghị định nào để xử phạt?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            "nd168_2024_recursive_00243",
+            "nd238_2026_recursive_00001",
+            "nd238_2026_recursive_00025",
+            "nd168_2024_recursive_00242",
+            "nd168_2024_recursive_00210",
+            "nd238_2026_recursive_00024",
+            "nd168_2024_recursive_00208",
+            "nd168_2024_recursive_00209",
+            "luat_ttatgt_vbhn55_2026_recursive_00141",
+            "nd168_2024_recursive_00211"
+          ]
+        }
+      ]
+    },
+    "legal": {
+      "chunks": 1573,
+      "avg_tokens": 171.2,
+      "max_tokens": 512,
+      "coverage": 1.0,
+      "hit@1": 0.5,
+      "hit@3": 0.8333,
+      "hit@5": 1.0,
+      "hit@10": 1.0,
+      "recall@1": 0.4306,
+      "recall@3": 0.7111,
+      "recall@5": 0.8278,
+      "recall@10": 0.9306,
+      "mrr@10": 0.6922,
+      "ndcg@10": 0.728,
+      "embedding_seconds": 65.91,
+      "search_ms_per_query": 5.715,
+      "details": [
+        {
+          "id": "sign_001",
+          "query": "Biển P.127 có ý nghĩa gì?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "qcvn41_2024_legal_00169",
+            "qcvn41_2024_legal_00166",
+            "qcvn41_2024_legal_00170",
+            "qcvn41_2024_legal_00167",
+            "qcvn41_2024_legal_00155",
+            "qcvn41_2024_legal_00168",
+            "qcvn41_2024_legal_00165",
+            "qcvn41_2024_legal_00061",
+            "qcvn41_2024_legal_00034",
+            "qcvn41_2024_legal_00033"
+          ]
+        },
+        {
+          "id": "sign_002",
+          "query": "Biển P.125 là biển gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "qcvn41_2024_legal_00163",
+            "qcvn41_2024_legal_00061",
+            "qcvn41_2024_legal_00179",
+            "qcvn41_2024_legal_00169",
+            "qcvn41_2024_legal_00161",
+            "qcvn41_2024_legal_00153",
+            "qcvn41_2024_legal_00170",
+            "qcvn41_2024_legal_00177",
+            "qcvn41_2024_legal_00062",
+            "qcvn41_2024_legal_00151"
+          ]
+        },
+        {
+          "id": "sign_003",
+          "query": "Biển P.130 có ý nghĩa gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "qcvn41_2024_legal_00173",
+            "qcvn41_2024_legal_00061",
+            "qcvn41_2024_legal_00151",
+            "qcvn41_2024_legal_00317",
+            "qcvn41_2024_legal_00033",
+            "qcvn41_2024_legal_00175",
+            "qcvn41_2024_legal_00034",
+            "qcvn41_2024_legal_00048",
+            "qcvn41_2024_legal_00177",
+            "qcvn41_2024_legal_00176"
+          ]
+        },
+        {
+          "id": "sign_004",
+          "query": "Biển DP.134 báo hiệu điều gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "qcvn41_2024_legal_00178",
+            "qcvn41_2024_legal_00177",
+            "qcvn41_2024_legal_00179",
+            "qcvn41_2024_legal_00033",
+            "qcvn41_2024_legal_00252",
+            "qcvn41_2024_legal_00378",
+            "qcvn41_2024_legal_00034",
+            "qcvn41_2024_legal_00043",
+            "qcvn41_2024_legal_00048",
+            "qcvn41_2024_legal_00257"
+          ]
+        },
+        {
+          "id": "sign_005",
+          "query": "Biển R.122 yêu cầu người điều khiển phương tiện làm gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "qcvn41_2024_legal_00236",
+            "qcvn41_2024_legal_00048",
+            "qcvn41_2024_legal_00034",
+            "qcvn41_2024_legal_00049",
+            "qcvn41_2024_legal_00252",
+            "qcvn41_2024_legal_00033",
+            "qcvn41_2024_legal_00253",
+            "qcvn41_2024_legal_00239",
+            "qcvn41_2024_legal_00256",
+            "qcvn41_2024_legal_00257"
+          ]
+        },
+        {
+          "id": "sign_006",
+          "query": "Biển R.306 quy định gì về tốc độ?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "qcvn41_2024_legal_00243",
+            "qcvn41_2024_legal_00165",
+            "qcvn41_2024_legal_00048",
+            "qcvn41_2024_legal_00244",
+            "qcvn41_2024_legal_00169",
+            "qcvn41_2024_legal_00168",
+            "qcvn41_2024_legal_00167",
+            "qcvn41_2024_legal_00408",
+            "qcvn41_2024_legal_00237",
+            "qcvn41_2024_legal_00170"
+          ]
+        },
+        {
+          "id": "sign_007",
+          "query": "Biển W.201 dùng để cảnh báo gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 4,
+          "top_chunk_ids": [
+            "qcvn41_2024_legal_00042",
+            "qcvn41_2024_legal_00043",
+            "qcvn41_2024_legal_00233",
+            "qcvn41_2024_legal_00186",
+            "qcvn41_2024_legal_00210",
+            "qcvn41_2024_legal_00207",
+            "qcvn41_2024_legal_00196",
+            "qcvn41_2024_legal_00208",
+            "qcvn41_2024_legal_00215",
+            "qcvn41_2024_legal_00202"
+          ]
+        },
+        {
+          "id": "sign_008",
+          "query": "Biển phụ S.501 dùng để làm gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 5,
+          "top_chunk_ids": [
+            "qcvn41_2024_legal_00061",
+            "qcvn41_2024_legal_00317",
+            "qcvn41_2024_legal_00323",
+            "qcvn41_2024_legal_00318",
+            "qcvn41_2024_legal_00315",
+            "qcvn41_2024_legal_00062",
+            "qcvn41_2024_legal_00319",
+            "qcvn41_2024_legal_00320",
+            "qcvn41_2024_legal_00324",
+            "qcvn41_2024_legal_00325"
+          ]
+        },
+        {
+          "id": "rule_001",
+          "query": "Khi có đồng thời hiệu lệnh người điều khiển giao thông, đèn, biển báo và vạch kẻ đường thì phải ưu tiên chấp hành theo thứ tự nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "qcvn41_2024_legal_00008",
+            "luat_ttatgt_vbhn55_2026_legal_00076",
+            "luat_ttatgt_vbhn55_2026_legal_00077",
+            "qcvn41_2024_legal_00010",
+            "qcvn41_2024_legal_00015",
+            "qcvn41_2024_legal_00089",
+            "qcvn41_2024_legal_00013",
+            "qcvn41_2024_legal_00018",
+            "luat_ttatgt_vbhn55_2026_legal_00086",
+            "qcvn41_2024_legal_00052"
+          ]
+        },
+        {
+          "id": "rule_002",
+          "query": "Gặp đèn vàng thì người điều khiển phương tiện phải làm gì?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_legal_00122",
+            "luat_ttatgt_vbhn55_2026_legal_00078",
+            "qcvn41_2024_legal_00010",
+            "qcvn41_2024_legal_00011",
+            "qcvn41_2024_legal_00012",
+            "luat_ttatgt_vbhn55_2026_legal_00132",
+            "luat_ttatgt_vbhn55_2026_legal_00120",
+            "qcvn41_2024_legal_00015",
+            "qcvn41_2024_legal_00013",
+            "luat_ttatgt_vbhn55_2026_legal_00121"
+          ]
+        },
+        {
+          "id": "rule_003",
+          "query": "Nếu biển báo tạm thời và biển báo cố định có ý nghĩa khác nhau thì phải chấp hành biển nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_legal_00086",
+            "qcvn41_2024_legal_00025",
+            "qcvn41_2024_legal_00008",
+            "qcvn41_2024_legal_00024",
+            "qcvn41_2024_legal_00018",
+            "qcvn41_2024_legal_00200",
+            "qcvn41_2024_legal_00236",
+            "qcvn41_2024_legal_00061",
+            "qcvn41_2024_legal_00039",
+            "qcvn41_2024_legal_00306"
+          ]
+        },
+        {
+          "id": "rule_004",
+          "query": "Khi chuyển làn, mỗi lần được phép chuyển bao nhiêu làn?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_legal_00094",
+            "qcvn41_2024_legal_00124",
+            "nd168_2024_legal_00043",
+            "qcvn41_2024_legal_00256",
+            "qcvn41_2024_legal_00254",
+            "qcvn41_2024_legal_00339",
+            "nd168_2024_legal_00106",
+            "nd168_2024_legal_00080",
+            "nd168_2024_legal_00158",
+            "qcvn41_2024_legal_00338"
+          ]
+        },
+        {
+          "id": "rule_005",
+          "query": "Có được vượt xe trong hầm đường bộ không?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_legal_00139",
+            "luat_ttatgt_vbhn55_2026_legal_00138",
+            "luat_ttatgt_vbhn55_2026_legal_00102",
+            "luat_ttatgt_vbhn55_2026_legal_00140",
+            "qcvn41_2024_legal_00283",
+            "luat_ttatgt_vbhn55_2026_legal_00097",
+            "luat_ttatgt_vbhn55_2026_legal_00099",
+            "luat_ttatgt_vbhn55_2026_legal_00100",
+            "qcvn41_2024_legal_00227",
+            "luat_ttatgt_vbhn55_2026_legal_00098"
+          ]
+        },
+        {
+          "id": "rule_006",
+          "query": "Những nơi nào không được quay đầu xe?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_legal_00106",
+            "luat_ttatgt_vbhn55_2026_legal_00114",
+            "qcvn41_2024_legal_00186",
+            "qcvn41_2024_legal_00161",
+            "qcvn41_2024_legal_00034",
+            "luat_ttatgt_vbhn55_2026_legal_00108",
+            "nd168_2024_legal_00071",
+            "qcvn41_2024_legal_00271",
+            "qcvn41_2024_legal_00361",
+            "nd168_2024_legal_00120"
+          ]
+        },
+        {
+          "id": "rule_007",
+          "query": "Có được dừng hoặc đỗ xe trong phạm vi 5 mét tính từ mép đường giao nhau không?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 3,
+          "top_chunk_ids": [
+            "luat_ttatgt_vbhn55_2026_legal_00115",
+            "luat_ttatgt_vbhn55_2026_legal_00116",
+            "luat_ttatgt_vbhn55_2026_legal_00114",
+            "qcvn41_2024_legal_00350",
+            "luat_ttatgt_vbhn55_2026_legal_00091",
+            "luat_ttatgt_vbhn55_2026_legal_00125",
+            "luat_ttatgt_vbhn55_2026_legal_00126",
+            "luat_ttatgt_vbhn55_2026_legal_00167",
+            "nd168_2024_legal_00052",
+            "qcvn41_2024_legal_00355"
+          ]
+        },
+        {
+          "id": "penalty_001",
+          "query": "Ô tô chạy quá tốc độ từ 5 km/h đến dưới 10 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00078",
+            "nd168_2024_legal_00048",
+            "nd168_2024_legal_00090",
+            "nd168_2024_legal_00112",
+            "nd168_2024_legal_00136",
+            "nd168_2024_legal_00077",
+            "nd168_2024_legal_00138",
+            "nd168_2024_legal_00091",
+            "nd168_2024_legal_00132",
+            "nd168_2024_legal_00094"
+          ]
+        },
+        {
+          "id": "penalty_002",
+          "query": "Ô tô chạy vượt tốc độ cho phép 15 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00090",
+            "nd168_2024_legal_00078",
+            "nd168_2024_legal_00136",
+            "nd168_2024_legal_00048",
+            "nd168_2024_legal_00091",
+            "nd168_2024_legal_00132",
+            "nd168_2024_legal_00112",
+            "nd168_2024_legal_00094",
+            "nd168_2024_legal_00077",
+            "nd168_2024_legal_00095"
+          ]
+        },
+        {
+          "id": "penalty_003",
+          "query": "Ô tô chạy quá tốc độ trên 20 km/h đến 35 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00090",
+            "nd168_2024_legal_00078",
+            "nd168_2024_legal_00136",
+            "nd168_2024_legal_00091",
+            "nd168_2024_legal_00424",
+            "nd168_2024_legal_00425",
+            "nd168_2024_legal_00255",
+            "nd168_2024_legal_00093",
+            "nd168_2024_legal_00094",
+            "nd168_2024_legal_00270"
+          ]
+        },
+        {
+          "id": "penalty_004",
+          "query": "Ô tô vượt đèn đỏ bị phạt bao nhiêu?",
+          "relevant_chunks": 4,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00074",
+            "nd168_2024_legal_00093",
+            "nd168_2024_legal_00090",
+            "nd168_2024_legal_00102",
+            "nd168_2024_legal_00042",
+            "nd168_2024_legal_00091",
+            "nd168_2024_legal_00049",
+            "nd168_2024_legal_00095",
+            "nd168_2024_legal_00054",
+            "nd168_2024_legal_00132"
+          ]
+        },
+        {
+          "id": "penalty_005",
+          "query": "Đang lái ô tô mà dùng tay cầm điện thoại thì bị phạt bao nhiêu?",
+          "relevant_chunks": 3,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00081",
+            "nd168_2024_legal_00381",
+            "nd168_2024_legal_00170",
+            "nd168_2024_legal_00190",
+            "nd168_2024_legal_00057",
+            "nd168_2024_legal_00095",
+            "nd168_2024_legal_00094",
+            "nd168_2024_legal_00137",
+            "nd168_2024_legal_00055",
+            "nd168_2024_legal_00096"
+          ]
+        },
+        {
+          "id": "penalty_006",
+          "query": "Lái ô tô có nồng độ cồn chưa vượt quá 50 mg/100 ml máu hoặc 0,25 mg/l khí thở bị phạt bao nhiêu?",
+          "relevant_chunks": 4,
+          "first_relevant_rank": 5,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00095",
+            "nd168_2024_legal_00093",
+            "nd168_2024_legal_00136",
+            "nd168_2024_legal_00160",
+            "nd168_2024_legal_00134",
+            "nd168_2024_legal_00153",
+            "nd168_2024_legal_00090",
+            "nd168_2024_legal_00162",
+            "nd168_2024_legal_00177",
+            "nd168_2024_legal_00137"
+          ]
+        },
+        {
+          "id": "penalty_007",
+          "query": "Lái ô tô có nồng độ cồn vượt quá 0,4 mg/l khí thở bị phạt bao nhiêu?",
+          "relevant_chunks": 4,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00095",
+            "nd168_2024_legal_00093",
+            "nd168_2024_legal_00136",
+            "nd168_2024_legal_00090",
+            "nd168_2024_legal_00160",
+            "nd168_2024_legal_00162",
+            "nd168_2024_legal_00134",
+            "nd168_2024_legal_00180",
+            "nd168_2024_legal_00153",
+            "nd168_2024_legal_00177"
+          ]
+        },
+        {
+          "id": "penalty_008",
+          "query": "Xe máy chạy quá tốc độ từ 10 km/h đến 20 km/h bị phạt bao nhiêu?",
+          "relevant_chunks": 2,
+          "first_relevant_rank": 5,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00151",
+            "nd168_2024_legal_00149",
+            "nd168_2024_legal_00148",
+            "nd168_2024_legal_00136",
+            "nd168_2024_legal_00132",
+            "nd168_2024_legal_00112",
+            "nd168_2024_legal_00138",
+            "nd168_2024_legal_00078",
+            "nd168_2024_legal_00162",
+            "nd168_2024_legal_00137"
+          ]
+        },
+        {
+          "id": "penalty_009",
+          "query": "Xe máy vượt đèn đỏ bị phạt bao nhiêu?",
+          "relevant_chunks": 4,
+          "first_relevant_rank": 4,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00148",
+            "nd168_2024_legal_00149",
+            "nd168_2024_legal_00102",
+            "nd168_2024_legal_00160",
+            "nd168_2024_legal_00132",
+            "nd168_2024_legal_00125",
+            "nd168_2024_legal_00166",
+            "nd168_2024_legal_00158",
+            "nd168_2024_legal_00108",
+            "nd168_2024_legal_00152"
+          ]
+        },
+        {
+          "id": "penalty_010",
+          "query": "Đang điều khiển xe máy mà dùng tay cầm điện thoại thì bị phạt bao nhiêu?",
+          "relevant_chunks": 3,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00170",
+            "nd168_2024_legal_00081",
+            "nd168_2024_legal_00227",
+            "nd168_2024_legal_00137",
+            "nd168_2024_legal_00161",
+            "nd168_2024_legal_00156",
+            "nd168_2024_legal_00180",
+            "nd168_2024_legal_00132",
+            "nd168_2024_legal_00148",
+            "nd168_2024_legal_00228"
+          ]
+        },
+        {
+          "id": "amendment_001",
+          "query": "Theo quy định sửa đổi năm 2026, chở trẻ dưới 10 tuổi và thấp dưới 1,35 m trên ô tô mà không dùng thiết bị an toàn phù hợp bị xử lý thế nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd238_2026_legal_00005",
+            "luat_ttatgt_vbhn55_2026_legal_00074",
+            "nd168_2024_legal_00328",
+            "nd168_2024_legal_00059",
+            "luat_ttatgt_vbhn55_2026_legal_00235",
+            "luat_ttatgt_vbhn55_2026_legal_00233",
+            "nd238_2026_legal_00006",
+            "luat_ttatgt_vbhn55_2026_legal_00234",
+            "nd238_2026_legal_00025",
+            "nd168_2024_legal_00326"
+          ]
+        },
+        {
+          "id": "amendment_002",
+          "query": "Nghị định 238/2026/NĐ-CP có hiệu lực từ ngày nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd238_2026_legal_00001",
+            "nd238_2026_legal_00069",
+            "luat_ttatgt_vbhn55_2026_legal_00435",
+            "nd168_2024_legal_00597",
+            "luat_ttatgt_vbhn55_2026_legal_00447",
+            "luat_ttatgt_vbhn55_2026_legal_00449",
+            "luat_ttatgt_vbhn55_2026_legal_00446",
+            "luat_ttatgt_vbhn55_2026_legal_00450",
+            "luat_ttatgt_vbhn55_2026_legal_00448",
+            "luat_ttatgt_vbhn55_2026_legal_00445"
+          ]
+        },
+        {
+          "id": "amendment_003",
+          "query": "Quy định xử phạt liên quan đến thiết bị ghi nhận hình ảnh người lái xe đối với một số xe kinh doanh vận tải có hiệu lực từ khi nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd238_2026_legal_00051",
+            "luat_ttatgt_vbhn55_2026_legal_00435",
+            "nd168_2024_legal_00321",
+            "luat_ttatgt_vbhn55_2026_legal_00363",
+            "luat_ttatgt_vbhn55_2026_legal_00062",
+            "nd168_2024_legal_00316",
+            "nd238_2026_legal_00028",
+            "nd168_2024_legal_00320",
+            "nd168_2024_legal_00510",
+            "luat_ttatgt_vbhn55_2026_legal_00448"
+          ]
+        },
+        {
+          "id": "amendment_004",
+          "query": "Quy định xử phạt liên quan đến thiết bị ghi nhận hình ảnh khoang chở khách có hiệu lực từ khi nào?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 1,
+          "top_chunk_ids": [
+            "nd238_2026_legal_00051",
+            "luat_ttatgt_vbhn55_2026_legal_00435",
+            "luat_ttatgt_vbhn55_2026_legal_00062",
+            "luat_ttatgt_vbhn55_2026_legal_00363",
+            "nd238_2026_legal_00025",
+            "nd168_2024_legal_00321",
+            "nd238_2026_legal_00003",
+            "nd238_2026_legal_00028",
+            "nd238_2026_legal_00015",
+            "nd238_2026_legal_00004"
+          ]
+        },
+        {
+          "id": "amendment_005",
+          "query": "Một hành vi vi phạm xảy ra và kết thúc trước khi Nghị định 238/2026 có hiệu lực nhưng sau đó mới bị phát hiện thì áp dụng nghị định nào để xử phạt?",
+          "relevant_chunks": 1,
+          "first_relevant_rank": 2,
+          "top_chunk_ids": [
+            "nd168_2024_legal_00599",
+            "nd238_2026_legal_00072",
+            "nd238_2026_legal_00001",
+            "nd168_2024_legal_00600",
+            "nd238_2026_legal_00069",
+            "nd238_2026_legal_00051",
+            "nd168_2024_legal_00520",
+            "nd168_2024_legal_00598",
+            "nd168_2024_legal_00579",
+            "nd168_2024_legal_00519"
+          ]
+        }
+      ]
+    }
+  }
+}

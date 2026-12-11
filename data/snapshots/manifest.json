@@ -1,0 +1,511 @@
+{
+  "schema_version": 1,
+  "artifacts": {
+    "qcvn41_2024": {
+      "document_id": "qcvn41_2024",
+      "part": null,
+      "versions": [
+        {
+          "sha256": "b6b99d0a0aeb13fe79072831857ece15bb254d8fb7817e80e4a2739a0d2145ce",
+          "file": "objects/b6b99d0a0aeb13fe79072831857ece15bb254d8fb7817e80e4a2739a0d2145ce.pdf",
+          "size_bytes": 25535085,
+          "first_seen_at": "2026-12-10T06:49:22.477988+00:00",
+          "review_status": "pending_review",
+          "catalog_metadata": {
+            "artifact_id": "qcvn41_2024",
+            "document_id": "qcvn41_2024",
+            "title": "QCVN 41:2024/BGTVT - Quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ",
+            "number": "QCVN 41:2024/BGTVT",
+            "part": null,
+            "local_path": "qcvn41_2024.pdf",
+            "official_page_url": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/51-bgtvt-kem.pdf",
+            "effective_events": [
+              {
+                "date": "2025-01-01",
+                "kind": "effective_from",
+                "scope": "document",
+                "note": "Theo trang thuộc tính Thông tư 51/2024/TT-BGTVT; chưa đối chiếu lịch sử sửa đổi từng mục."
+              }
+            ],
+            "relations": [],
+            "verification_status": "pending_review"
+          },
+          "observations": [
+            {
+              "provenance": "local_import",
+              "source_url": null,
+              "retrieved_at": "2026-12-10T06:49:22.477988+00:00"
+            },
+            {
+              "provenance": "official_download",
+              "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/51-bgtvt-kem.pdf",
+              "retrieved_at": "2026-12-10T06:49:26.567779+00:00"
+            }
+          ]
+        }
+      ],
+      "current_sha256": "b6b99d0a0aeb13fe79072831857ece15bb254d8fb7817e80e4a2739a0d2145ce",
+      "last_checked_at": "2026-12-10T07:41:14.789895+00:00",
+      "http_cache": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/51-bgtvt-kem.pdf",
+        "sha256": "b6b99d0a0aeb13fe79072831857ece15bb254d8fb7817e80e4a2739a0d2145ce",
+        "etag": null,
+        "last_modified": null
+      },
+      "catalog_revisions": [
+        {
+          "sha256": "dfe2467095c9f82baa76f0d8cd77456708b145a36fd1d60d4a32e9631bf95c6a",
+          "recorded_at": "2026-12-10T07:41:14.790189+00:00",
+          "metadata": {
+            "artifact_id": "qcvn41_2024",
+            "document_id": "qcvn41_2024",
+            "title": "QCVN 41:2024/BGTVT - Quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ",
+            "number": "QCVN 41:2024/BGTVT",
+            "part": null,
+            "local_path": "qcvn41_2024.pdf",
+            "official_page_url": "https://vanban.chinhphu.vn/?classid=1&docid=211908&pageid=27160",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/51-bgtvt-kem.pdf",
+            "effective_events": [
+              {
+                "date": "2025-01-01",
+                "kind": "effective_from",
+                "scope": "document",
+                "note": "Theo trang thuộc tính Thông tư 51/2024/TT-BGTVT; chưa đối chiếu lịch sử sửa đổi từng mục."
+              }
+            ],
+            "relations": [],
+            "verification_status": "pending_review",
+            "attachment_match": "51-bgtvt-kem.pdf"
+          }
+        }
+      ]
+    },
+    "luat_ttatgt_vbhn55_2026": {
+      "document_id": "luat_ttatgt_vbhn55_2026",
+      "part": null,
+      "versions": [
+        {
+          "sha256": "9a20c8e616d444e3abe63c765a225d0797b7079c9a18e5fe7da0fc4f46847dac",
+          "file": "objects/9a20c8e616d444e3abe63c765a225d0797b7079c9a18e5fe7da0fc4f46847dac.pdf",
+          "size_bytes": 2379606,
+          "first_seen_at": "2026-12-10T06:49:22.488220+00:00",
+          "review_status": "pending_review",
+          "catalog_metadata": {
+            "artifact_id": "luat_ttatgt_vbhn55_2026",
+            "document_id": "luat_ttatgt_vbhn55_2026",
+            "title": "VBHN 55/VBHN-VPQH - Luật Trật tự, an toàn giao thông đường bộ",
+            "number": "55/VBHN-VPQH",
+            "part": null,
+            "local_path": "luat_ttatgt_vbhn55_2026.pdf",
+            "official_page_url": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+            "effective_events": [
+              {
+                "date": "2026-03-23",
+                "kind": "consolidated_on",
+                "scope": "document",
+                "note": "Ngày xác thực VBHN, không phải ngày hiệu lực của mọi điều khoản."
+              },
+              {
+                "date": "2025-01-01",
+                "kind": "effective_from",
+                "scope": "base_law_36_2024",
+                "note": "Phần mở đầu VBHN; cần duyệt từng đơn vị pháp lý."
+              },
+              {
+                "date": "2026-07-01",
+                "kind": "amendment_effective_from",
+                "scope": "law_118_2025",
+                "note": "Phần mở đầu VBHN; không áp dụng ngược nội dung đã sửa."
+              }
+            ],
+            "relations": [
+              {
+                "kind": "consolidates",
+                "document_number": "36/2024/QH15"
+              },
+              {
+                "kind": "incorporates_amendment",
+                "document_number": "118/2025/QH15"
+              }
+            ],
+            "verification_status": "pending_review"
+          },
+          "observations": [
+            {
+              "provenance": "local_import",
+              "source_url": null,
+              "retrieved_at": "2026-12-10T06:49:22.488220+00:00"
+            },
+            {
+              "provenance": "official_download",
+              "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+              "retrieved_at": "2026-12-10T06:49:27.092865+00:00"
+            }
+          ]
+        }
+      ],
+      "current_sha256": "9a20c8e616d444e3abe63c765a225d0797b7079c9a18e5fe7da0fc4f46847dac",
+      "last_checked_at": "2026-12-10T07:41:15.314256+00:00",
+      "http_cache": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+        "sha256": "9a20c8e616d444e3abe63c765a225d0797b7079c9a18e5fe7da0fc4f46847dac",
+        "etag": null,
+        "last_modified": null
+      },
+      "catalog_revisions": [
+        {
+          "sha256": "e8a483a4b792ff47f14234c44d8d746d4ddd08c4e2f734b7605892b6aade92b2",
+          "recorded_at": "2026-12-10T07:41:15.314568+00:00",
+          "metadata": {
+            "artifact_id": "luat_ttatgt_vbhn55_2026",
+            "document_id": "luat_ttatgt_vbhn55_2026",
+            "title": "VBHN 55/VBHN-VPQH - Luật Trật tự, an toàn giao thông đường bộ",
+            "number": "55/VBHN-VPQH",
+            "part": null,
+            "local_path": "luat_ttatgt_vbhn55_2026.pdf",
+            "official_page_url": "https://chinhphu.vn/?classid=0&docid=217295&pageid=27160",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+            "effective_events": [
+              {
+                "date": "2026-03-23",
+                "kind": "consolidated_on",
+                "scope": "document",
+                "note": "Ngày xác thực VBHN, không phải ngày hiệu lực của mọi điều khoản."
+              },
+              {
+                "date": "2025-01-01",
+                "kind": "effective_from",
+                "scope": "base_law_36_2024",
+                "note": "Phần mở đầu VBHN; cần duyệt từng đơn vị pháp lý."
+              },
+              {
+                "date": "2026-07-01",
+                "kind": "amendment_effective_from",
+                "scope": "law_118_2025",
+                "note": "Phần mở đầu VBHN; không áp dụng ngược nội dung đã sửa."
+              }
+            ],
+            "relations": [
+              {
+                "kind": "consolidates",
+                "document_number": "36/2024/QH15"
+              },
+              {
+                "kind": "incorporates_amendment",
+                "document_number": "118/2025/QH15"
+              }
+            ],
+            "verification_status": "pending_review",
+            "attachment_match": "55-vbhn-vpqh.pdf"
+          }
+        }
+      ]
+    },
+    "nd168_2024_part1": {
+      "document_id": "nd168_2024",
+      "part": 1,
+      "versions": [
+        {
+          "sha256": "d771ae0ac2c72f03ea5d5e97f5dd463dde73d2a6be8cb0187660873f5232664d",
+          "file": "objects/d771ae0ac2c72f03ea5d5e97f5dd463dde73d2a6be8cb0187660873f5232664d.pdf",
+          "size_bytes": 1353298,
+          "first_seen_at": "2026-12-10T06:49:22.496949+00:00",
+          "review_status": "pending_review",
+          "catalog_metadata": {
+            "artifact_id": "nd168_2024_part1",
+            "document_id": "nd168_2024",
+            "title": "Nghị định 168/2024/NĐ-CP",
+            "number": "168/2024/NĐ-CP",
+            "part": 1,
+            "local_path": "nd168_2024_part1.pdf",
+            "official_page_url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+            "source_url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-168-2024-nd-cp-43733-54010?format=pdf",
+            "effective_events": [
+              {
+                "date": "2025-01-01",
+                "kind": "effective_from",
+                "scope": "document",
+                "note": "Ngày hiệu lực văn bản gốc; sửa đổi từng phần phải xử lý tại T03."
+              }
+            ],
+            "relations": [
+              {
+                "kind": "amended_by",
+                "document_id": "nd238_2026"
+              }
+            ],
+            "verification_status": "pending_review"
+          },
+          "observations": [
+            {
+              "provenance": "local_import",
+              "source_url": null,
+              "retrieved_at": "2026-12-10T06:49:22.496949+00:00"
+            },
+            {
+              "provenance": "official_download",
+              "source_url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+              "retrieved_at": "2026-12-10T07:34:26.541736+00:00"
+            }
+          ]
+        }
+      ],
+      "current_sha256": "d771ae0ac2c72f03ea5d5e97f5dd463dde73d2a6be8cb0187660873f5232664d",
+      "last_checked_at": "2026-12-10T07:41:15.582517+00:00",
+      "http_cache": {
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+        "sha256": "d771ae0ac2c72f03ea5d5e97f5dd463dde73d2a6be8cb0187660873f5232664d",
+        "etag": null,
+        "last_modified": null
+      },
+      "catalog_revisions": [
+        {
+          "sha256": "a64bea1e3da3043b9e6de00bde572fec170d17f93c05fbe090ed61ff83b806a1",
+          "recorded_at": "2026-12-10T07:41:15.582839+00:00",
+          "metadata": {
+            "artifact_id": "nd168_2024_part1",
+            "document_id": "nd168_2024",
+            "title": "Nghị định 168/2024/NĐ-CP",
+            "number": "168/2024/NĐ-CP",
+            "part": 1,
+            "local_path": "nd168_2024_part1.pdf",
+            "official_page_url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+            "source_url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFO3YB1Fs342oEPcNsalkOOhLQ1sFKfqhZrZAe5Qz9ig8gG3ryGHhKI1CWcuSgZW91Q~~&file_name=2025_75+%2b+76_168-2024-N%c4%90-CP.pdf",
+            "effective_events": [
+              {
+                "date": "2025-01-01",
+                "kind": "effective_from",
+                "scope": "document",
+                "note": "Ngày hiệu lực văn bản gốc; sửa đổi từng phần phải xử lý tại T03."
+              }
+            ],
+            "relations": [
+              {
+                "kind": "amended_by",
+                "document_id": "nd238_2026"
+              }
+            ],
+            "verification_status": "pending_review",
+            "attachment_match": "2025_75"
+          }
+        }
+      ]
+    },
+    "nd168_2024_part2": {
+      "document_id": "nd168_2024",
+      "part": 2,
+      "versions": [
+        {
+          "sha256": "1d6debc31b4babd0a043a50d3732be1618734122ef00a6610c5483faad473496",
+          "file": "objects/1d6debc31b4babd0a043a50d3732be1618734122ef00a6610c5483faad473496.pdf",
+          "size_bytes": 520637,
+          "first_seen_at": "2026-12-10T06:49:22.503315+00:00",
+          "review_status": "pending_review",
+          "catalog_metadata": {
+            "artifact_id": "nd168_2024_part2",
+            "document_id": "nd168_2024",
+            "title": "Nghị định 168/2024/NĐ-CP",
+            "number": "168/2024/NĐ-CP",
+            "part": 2,
+            "local_path": "nd168_2024_part2.pdf",
+            "official_page_url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+            "source_url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-168-2024-nd-cp-43733-54013?format=pdf",
+            "effective_events": [
+              {
+                "date": "2025-01-01",
+                "kind": "effective_from",
+                "scope": "document",
+                "note": "Ngày hiệu lực văn bản gốc; sửa đổi từng phần phải xử lý tại T03."
+              }
+            ],
+            "relations": [
+              {
+                "kind": "amended_by",
+                "document_id": "nd238_2026"
+              }
+            ],
+            "verification_status": "pending_review"
+          },
+          "observations": [
+            {
+              "provenance": "local_import",
+              "source_url": null,
+              "retrieved_at": "2026-12-10T06:49:22.503315+00:00"
+            },
+            {
+              "provenance": "official_download",
+              "source_url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+              "retrieved_at": "2026-12-10T07:34:27.032033+00:00"
+            }
+          ]
+        }
+      ],
+      "current_sha256": "1d6debc31b4babd0a043a50d3732be1618734122ef00a6610c5483faad473496",
+      "last_checked_at": "2026-12-10T07:41:16.392824+00:00",
+      "http_cache": {
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+        "sha256": "1d6debc31b4babd0a043a50d3732be1618734122ef00a6610c5483faad473496",
+        "etag": null,
+        "last_modified": null
+      },
+      "catalog_revisions": [
+        {
+          "sha256": "b1bed31b14a90b7890244e2f7a97c8312806694b1c8943a5144c90217c6b2a66",
+          "recorded_at": "2026-12-10T07:41:16.393296+00:00",
+          "metadata": {
+            "artifact_id": "nd168_2024_part2",
+            "document_id": "nd168_2024",
+            "title": "Nghị định 168/2024/NĐ-CP",
+            "number": "168/2024/NĐ-CP",
+            "part": 2,
+            "local_path": "nd168_2024_part2.pdf",
+            "official_page_url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+            "source_url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNidAfjK_asJmOrDeHlDqFG-EQ-9GsFNgF2fbW0jL0ATQ6g4YdbHBWhVKqDMXxwM7GAjLaKNzqnUEdtwZxWEPVQ~~&file_name=2025_77+%2b+78_168-2024-N%c4%90-CP.pdf",
+            "effective_events": [
+              {
+                "date": "2025-01-01",
+                "kind": "effective_from",
+                "scope": "document",
+                "note": "Ngày hiệu lực văn bản gốc; sửa đổi từng phần phải xử lý tại T03."
+              }
+            ],
+            "relations": [
+              {
+                "kind": "amended_by",
+                "document_id": "nd238_2026"
+              }
+            ],
+            "verification_status": "pending_review",
+            "attachment_match": "2025_77"
+          }
+        }
+      ]
+    },
+    "nd238_2026": {
+      "document_id": "nd238_2026",
+      "part": null,
+      "versions": [
+        {
+          "sha256": "e0a45c4b1fbb1ef3f2cb98031ebb20a27428802b50f02648cfccc4096ee89f2b",
+          "file": "objects/e0a45c4b1fbb1ef3f2cb98031ebb20a27428802b50f02648cfccc4096ee89f2b.pdf",
+          "size_bytes": 858174,
+          "first_seen_at": "2026-12-10T06:49:22.510887+00:00",
+          "review_status": "pending_review",
+          "catalog_metadata": {
+            "artifact_id": "nd238_2026",
+            "document_id": "nd238_2026",
+            "title": "Nghị định 238/2026/NĐ-CP sửa đổi Nghị định 168/2024/NĐ-CP",
+            "number": "238/2026/NĐ-CP",
+            "part": null,
+            "local_path": "nd238_2026.pdf",
+            "official_page_url": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/238-ndcp.signed.pdf",
+            "effective_events": [
+              {
+                "date": "2026-08-15",
+                "kind": "effective_from",
+                "scope": "document",
+                "note": "Theo trang thuộc tính Chính phủ; điều khoản chuyển tiếp và từng điểm sửa đổi chờ duyệt."
+              }
+            ],
+            "relations": [
+              {
+                "kind": "amends",
+                "document_id": "nd168_2024"
+              }
+            ],
+            "verification_status": "pending_review"
+          },
+          "observations": [
+            {
+              "provenance": "local_import",
+              "source_url": null,
+              "retrieved_at": "2026-12-10T06:49:22.510887+00:00"
+            }
+          ]
+        },
+        {
+          "sha256": "f132e2e941d4b0d704b9790b65dc451c8642062624030cfc24f7c8186f5d7d21",
+          "file": "objects/f132e2e941d4b0d704b9790b65dc451c8642062624030cfc24f7c8186f5d7d21.pdf",
+          "size_bytes": 626064,
+          "first_seen_at": "2026-12-10T06:49:28.043172+00:00",
+          "review_status": "pending_review",
+          "catalog_metadata": {
+            "artifact_id": "nd238_2026",
+            "document_id": "nd238_2026",
+            "title": "Nghị định 238/2026/NĐ-CP sửa đổi Nghị định 168/2024/NĐ-CP",
+            "number": "238/2026/NĐ-CP",
+            "part": null,
+            "local_path": "nd238_2026.pdf",
+            "official_page_url": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/238-ndcp.signed.pdf",
+            "effective_events": [
+              {
+                "date": "2026-08-15",
+                "kind": "effective_from",
+                "scope": "document",
+                "note": "Theo trang thuộc tính Chính phủ; điều khoản chuyển tiếp và từng điểm sửa đổi chờ duyệt."
+              }
+            ],
+            "relations": [
+              {
+                "kind": "amends",
+                "document_id": "nd168_2024"
+              }
+            ],
+            "verification_status": "pending_review"
+          },
+          "observations": [
+            {
+              "provenance": "official_download",
+              "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/238-ndcp.signed.pdf",
+              "retrieved_at": "2026-12-10T06:49:28.043172+00:00"
+            }
+          ]
+        }
+      ],
+      "current_sha256": "f132e2e941d4b0d704b9790b65dc451c8642062624030cfc24f7c8186f5d7d21",
+      "last_checked_at": "2026-12-10T07:41:17.175353+00:00",
+      "http_cache": {
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/238-ndcp.signed.pdf",
+        "sha256": "f132e2e941d4b0d704b9790b65dc451c8642062624030cfc24f7c8186f5d7d21",
+        "etag": null,
+        "last_modified": null
+      },
+      "catalog_revisions": [
+        {
+          "sha256": "36edceea25e93bcef889cd1811e010207007adf3966dd397ce0615583c925c92",
+          "recorded_at": "2026-12-10T07:41:17.175768+00:00",
+          "metadata": {
+            "artifact_id": "nd238_2026",
+            "document_id": "nd238_2026",
+            "title": "Nghị định 238/2026/NĐ-CP sửa đổi Nghị định 168/2024/NĐ-CP",
+            "number": "238/2026/NĐ-CP",
+            "part": null,
+            "local_path": "nd238_2026.pdf",
+            "official_page_url": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160",
+            "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/238-ndcp.signed.pdf",
+            "effective_events": [
+              {
+                "date": "2026-08-15",
+                "kind": "effective_from",
+                "scope": "document",
+                "note": "Theo trang thuộc tính Chính phủ; điều khoản chuyển tiếp và từng điểm sửa đổi chờ duyệt."
+              }
+            ],
+            "relations": [
+              {
+                "kind": "amends",
+                "document_id": "nd168_2024"
+              }
+            ],
+            "verification_status": "pending_review",
+            "attachment_match": "238-ndcp.signed.pdf"
+          }
+        }
+      ]
+    }
+  }
+}

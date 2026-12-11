@@ -1,0 +1,271 @@
+[
+  {
+    "id": "text_law",
+    "input": {
+      "schema_version": 1,
+      "question": "Biển P.127 có ý nghĩa gì?",
+      "asked_at": "2026-12-10T12:00:00+07:00"
+    },
+    "output": {
+      "schema_version": 1,
+      "status": "answered",
+      "answer": "Biển P.127 báo tốc độ tối đa cho phép.",
+      "applies_on": "2026-12-10",
+      "missing_facts": [],
+      "claims": [
+        {
+          "claim_id": "meaning",
+          "kind": "sign_meaning",
+          "text": "Biển P.127 báo tốc độ tối đa cho phép.",
+          "sources": [
+            {
+              "document_id": "qcvn41_2024",
+              "unit_id": "qcvn41_2024:appendix:B:item:27",
+              "snapshot_id": "fixture-not-reviewed",
+              "source_file": "qcvn41_2024.pdf",
+              "source_page": 89,
+              "source_url": "https://congbao.chinhphu.vn/",
+              "quote": "B.27 Biển số P.127 \"Tốc độ tối đa cho phép\"",
+              "valid_from": "2025-01-01",
+              "valid_to": null
+            }
+          ]
+        }
+      ],
+      "fines": [],
+      "trace": {
+        "selected_event_id": null,
+        "candidate_event_ids": [],
+        "reason": "Tra cứu trực tiếp mã biển.",
+        "retrieval_state": "online"
+      }
+    }
+  },
+  {
+    "id": "one_clear_sign",
+    "input": {
+      "schema_version": 1,
+      "question": "Biển này là gì?",
+      "asked_at": "2026-12-10T12:00:00+07:00",
+      "question_time_s": 13,
+      "sign_events": [
+        {
+          "event_id": "sign-1",
+          "start_s": 10,
+          "end_s": 12,
+          "candidates": [
+            {
+              "code": "P.127",
+              "confidence": 0.98,
+              "value": 60,
+              "supplementary": []
+            }
+          ],
+          "lane": null,
+          "direction": null
+        }
+      ],
+      "vehicle_type": "car",
+      "facts": {
+        "actual_speed_kmh": null,
+        "violation_observed": null
+      }
+    },
+    "output": {
+      "schema_version": 1,
+      "status": "answered",
+      "answer": "Biển P.127 báo tốc độ tối đa cho phép.",
+      "applies_on": "2026-12-10",
+      "missing_facts": [],
+      "claims": [
+        {
+          "claim_id": "meaning",
+          "kind": "sign_meaning",
+          "text": "Biển P.127 báo tốc độ tối đa cho phép.",
+          "sources": [
+            {
+              "document_id": "qcvn41_2024",
+              "unit_id": "qcvn41_2024:appendix:B:item:27",
+              "snapshot_id": "fixture-not-reviewed",
+              "source_file": "qcvn41_2024.pdf",
+              "source_page": 89,
+              "source_url": "https://congbao.chinhphu.vn/",
+              "quote": "B.27 Biển số P.127 \"Tốc độ tối đa cho phép\"",
+              "valid_from": "2025-01-01",
+              "valid_to": null
+            }
+          ]
+        }
+      ],
+      "fines": [],
+      "trace": {
+        "selected_event_id": "sign-1",
+        "candidate_event_ids": [
+          "sign-1"
+        ],
+        "reason": "Một biển rõ vừa ra khỏi hình; fixture gán nhãn sẵn.",
+        "retrieval_state": "online"
+      }
+    }
+  },
+  {
+    "id": "missing_speed",
+    "input": {
+      "schema_version": 1,
+      "question": "Vượt biển này phạt bao nhiêu?",
+      "asked_at": "2026-12-10T12:00:00+07:00",
+      "question_time_s": 13,
+      "sign_events": [
+        {
+          "event_id": "sign-1",
+          "start_s": 10,
+          "end_s": 12,
+          "candidates": [
+            {
+              "code": "P.127",
+              "confidence": 0.98,
+              "value": 60,
+              "supplementary": []
+            }
+          ],
+          "lane": null,
+          "direction": null
+        }
+      ],
+      "vehicle_type": "car",
+      "facts": {
+        "actual_speed_kmh": null,
+        "violation_observed": null
+      }
+    },
+    "output": {
+      "schema_version": 1,
+      "status": "partial",
+      "answer": "Biển P.127 báo tốc độ tối đa cho phép. Khi đó xe chạy bao nhiêu km/h?",
+      "applies_on": "2026-12-10",
+      "missing_facts": [
+        "actual_speed_kmh"
+      ],
+      "claims": [
+        {
+          "claim_id": "meaning",
+          "kind": "sign_meaning",
+          "text": "Biển P.127 báo tốc độ tối đa cho phép.",
+          "sources": [
+            {
+              "document_id": "qcvn41_2024",
+              "unit_id": "qcvn41_2024:appendix:B:item:27",
+              "snapshot_id": "fixture-not-reviewed",
+              "source_file": "qcvn41_2024.pdf",
+              "source_page": 89,
+              "source_url": "https://congbao.chinhphu.vn/",
+              "quote": "B.27 Biển số P.127 \"Tốc độ tối đa cho phép\"",
+              "valid_from": "2025-01-01",
+              "valid_to": null
+            }
+          ]
+        }
+      ],
+      "fines": [],
+      "trace": {
+        "selected_event_id": "sign-1",
+        "candidate_event_ids": [
+          "sign-1"
+        ],
+        "reason": "Thiếu tốc độ thực tế; hình biển chưa chứng minh xe vi phạm.",
+        "retrieval_state": "online"
+      }
+    }
+  },
+  {
+    "id": "ambiguous_signs",
+    "input": {
+      "schema_version": 1,
+      "question": "Vượt biển này phạt bao nhiêu?",
+      "asked_at": "2026-12-10T12:00:00+07:00",
+      "question_time_s": 13,
+      "sign_events": [
+        {
+          "event_id": "sign-1",
+          "start_s": 10,
+          "end_s": 12,
+          "candidates": [
+            {
+              "code": "P.127",
+              "confidence": 0.98,
+              "value": 60,
+              "supplementary": []
+            }
+          ],
+          "lane": null,
+          "direction": null
+        },
+        {
+          "event_id": "sign-2",
+          "start_s": 10,
+          "end_s": 12,
+          "candidates": [
+            {
+              "code": "P.127",
+              "confidence": 0.98,
+              "value": 80,
+              "supplementary": []
+            }
+          ],
+          "lane": null,
+          "direction": null
+        }
+      ],
+      "vehicle_type": "car",
+      "facts": {
+        "actual_speed_kmh": null,
+        "violation_observed": null
+      }
+    },
+    "output": {
+      "schema_version": 1,
+      "status": "clarify",
+      "answer": "Bạn đang hỏi biển 60 hay biển 80 km/h?",
+      "applies_on": "2026-12-10",
+      "missing_facts": [
+        "sign_event_id"
+      ],
+      "claims": [],
+      "fines": [],
+      "trace": {
+        "selected_event_id": null,
+        "candidate_event_ids": [
+          "sign-1",
+          "sign-2"
+        ],
+        "reason": "Hai biển khả dĩ, chưa biết biển nào áp dụng cho làn xe.",
+        "retrieval_state": "online"
+      }
+    }
+  },
+  {
+    "id": "offline_without_verified_snapshot",
+    "input": {
+      "schema_version": 1,
+      "question": "Biển P.127 có ý nghĩa gì?",
+      "asked_at": "2026-12-10T12:00:00+07:00"
+    },
+    "output": {
+      "schema_version": 1,
+      "status": "insufficient_evidence",
+      "answer": "Chưa xác minh được nguồn áp dụng cho ngày tình huống.",
+      "applies_on": "2026-12-10",
+      "missing_facts": [
+        "verified_source"
+      ],
+      "claims": [],
+      "fines": [],
+      "trace": {
+        "selected_event_id": null,
+        "candidate_event_ids": [],
+        "reason": "Mất mạng và không có snapshot đã duyệt cho ngày cần tra.",
+        "retrieval_state": "unavailable"
+      }
+    }
+  }
+]
